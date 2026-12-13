@@ -84,6 +84,11 @@
                 <category android:name="android.intent.category.DEFAULT"/>
             </intent-filter>
         </activity>
+        <receiver android:directBootAware="true" android:enabled="true" android:exported="true" android:name="cn.nubia.redmagickyi.redmagicapp.PowerChargeReceiver" android:process=":powercharge">
+            <intent-filter>
+                <action android:name="android.intent.action.ACTION_POWER_CONNECTED"/>
+            </intent-filter>
+        </receiver>
         <activity android:configChanges="density|fontScale|keyboard|keyboardHidden|layoutDirection|locale|mcc|mnc|navigation|orientation|screenLayout|screenSize|smallestScreenSize|touchscreen|uiMode" android:directBootAware="true" android:excludeFromRecents="true" android:exported="true" android:launchMode="singleInstance" android:name="cn.nubia.redmagickyi.redmagicapp.AlarmClockActivity" android:process=":alarmclock" android:screenOrientation="portrait" android:showOnLockScreen="true" android:showWhenLocked="true" android:taskAffinity="cn.nubia.redmagickyi.alarmclock" android:theme="@style/LockedScreenLandscapeActivityTheme">
             <intent-filter>
                 <action android:name="intent.action.redmagickyi.clock"/>

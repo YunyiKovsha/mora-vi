@@ -38,7 +38,8 @@ java -jar apktool.jar b mora-vi -o mora-vi.apk
 
 # Known limitations
 
-- Charging animation is not supported on non-Nubia ROMs because the feature
-  depends on Nubia system integration.
+- Charging animation is launched directly when Android reports
+  `ACTION_POWER_CONNECTED`, so no MacroDroid or other automation app is
+  required.
 - Alarm scheduling now opens the exact-alarm permission settings for the
   current app when Android requires that permission.
