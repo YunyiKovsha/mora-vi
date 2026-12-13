@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="rectangle">
+            <gradient android:startColor="@color/app_start_guide_seivece_cancel" android:endColor="@color/app_start_guide_seivece_cancel" android:angle="90.0" />
+            <stroke android:width="@dimen/ns_1_dp" android:color="@color/app_start_guide_seivece_cancel" />
+            <corners android:radius="@dimen/ns_4_dp" />
+        </shape>> </item>
+    <item android:bottom="1.0dip" android:end="1.0dip">
+        <shape android:shape="rectangle">
+            <solid android:color="@color/white" />
+            <stroke android:width="@dimen/ns_1_dp" android:color="@color/app_start_guide_seivece_cancel" />
+            <corners android:radius="@dimen/ns_4_dp" />
+        </shape>
+    </item>
+</layer-list>

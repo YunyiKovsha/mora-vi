@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:gravity="center" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:gravity="center" android:orientation="vertical" android:id="@id/layout_camera" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/live_mobile_face_margin_top" android:layout_marginEnd="@dimen/live_mobile_face_margin_right">
+        <cn.nubia.redmagickyi.pose.mobile.view.CameraSurface android:orientation="vertical" android:id="@id/cameraview" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <TextView android:textSize="@dimen/ns_14_dp" android:textColor="@color/mobile_live_camera_hint_text" android:gravity="center" android:id="@id/tv_hint" android:background="@color/mobile_live_camera_hint_bg" android:visibility="gone" android:layout_width="@dimen/live_mobile_surface_width" android:layout_height="@dimen/live_mobile_surface_height" android:text="@string/mobile_live_camera_hint" />
+        <ImageView android:layout_gravity="bottom|center" android:id="@id/iv_switch_camera" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/live_mobile_face_switch_camera_margin_bottom" android:src="@mipmap/live_pc_face_switch_camera" />
+    </FrameLayout>
+    <ImageView android:layout_gravity="end" android:id="@id/iv_close" android:padding="@dimen/live_mobile_face_close_padding" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/live_pc_face_close" />
+</FrameLayout>

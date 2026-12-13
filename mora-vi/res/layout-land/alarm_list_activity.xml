@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="horizontal" android:background="@mipmap/bg_otherpage" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include android:id="@id/title_layout" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/ns_16_dp" android:layout_toStartOf="@id/recycler_view" layout="@layout/coustom_title_back_layout" />
+    <FrameLayout android:id="@id/img_logo" android:layout_width="wrap_content" android:layout_height="fill_parent">
+        <RelativeLayout android:layout_gravity="center_vertical" android:layout_width="@dimen/ns_320_dp" android:layout_height="@dimen/ns_320_dp" android:layout_marginTop="@dimen/ns_31_dp" android:layout_marginBottom="@dimen/ns_2_dp" android:layout_marginStart="@dimen/ns_32_dp" android:layout_marginEnd="@dimen/ns_2_dp">
+            <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/alarm_list_title_bg" android:layout_centerInParent="true" />
+            <cn.nubia.redmagickyi.view.MarqueeView.MarqueeTextView android:id="@id/add_alarm" android:layout_marginBottom="@dimen/ns_24_dp" android:text="@string/alarm_add" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" app:defaultFontTypeface="true" style="@style/redmagic_button_commit" />
+        </RelativeLayout>
+    </FrameLayout>
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/recycler_view" android:layout_width="@dimen/ns_332p8_dp" android:layout_height="wrap_content" android:layout_marginStart="@dimen/ns_35p6_dp" android:layout_toEndOf="@id/img_logo" />
+</RelativeLayout>

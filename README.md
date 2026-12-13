@@ -18,3 +18,20 @@ This project is a fork of [Nubia Red Magic Ported Apps RM9P](https://github.com/
 - Polishing the localization of Vietnamese (our Fatherland language).
 - Change voice language to Chinese and Japanese (for details, read release notes).
 - Removed some unused voice language packs.
+
+# Source and build
+
+The `mora-vi` directory contains the decompiled Apktool source used by this fork.
+The Vietnamese resources are complete, and the project can be rebuilt with
+Apktool 2.10.0:
+
+```sh
+java -jar apktool.jar b mora-vi -o mora-vi.apk
+```
+
+# Known limitations
+
+- Charging animation is not supported on non-Nubia ROMs because the feature
+  depends on Nubia system integration.
+- Alarm scheduling now opens the exact-alarm permission settings for the
+  current app when Android requires that permission.

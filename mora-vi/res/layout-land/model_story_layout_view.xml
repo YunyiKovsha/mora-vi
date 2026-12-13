@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:id="@id/story_layout" android:layout_width="wrap_content" android:layout_height="@dimen/ns_258_dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:id="@id/story_detail_layout" android:visibility="gone" android:layout_width="@dimen/ns_180_dp" android:layout_height="@dimen/ns_200_dp" android:layoutDirection="locale" android:layout_marginEnd="@dimen/ns_6_dp">
+        <ImageView android:layout_gravity="end" android:id="@id/img_close" android:clickable="true" android:layout_width="@dimen/ns_18_dp" android:layout_height="@dimen/ns_18_dp" android:layout_marginTop="@dimen/ns_4_dp" android:src="@drawable/svg_ic_close" android:layout_marginEnd="@dimen/ns_12_dp" />
+        <LinearLayout android:orientation="vertical" android:background="@mipmap/skin_story_detail_bg" android:layout_width="@dimen/ns_180_dp" android:layout_height="@dimen/ns_176_dp" android:layout_marginTop="@dimen/ns_2_dp">
+            <LinearLayout android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/ns_9_dp">
+                <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="0.0dip" android:layout_height="@dimen/ns_22_dp" android:layout_weight="1.0">
+                    <cn.nubia.redmagickyi.view.MarqueeView.MarqueeTextView android:textSize="@dimen/ns_14_dp" android:textColor="@color/white_FFFFFFFF" android:ellipsize="marquee" android:gravity="center_vertical" android:id="@id/story_detail_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" android:marqueeRepeatLimit="marquee_forever" android:layout_marginStart="@dimen/ns_12_dp" />
+                </LinearLayout>
+                <cn.nubia.redmagickyi.view.MarqueeView.MarqueeTextView android:textSize="@dimen/ns_41_dp" android:textColor="@color/white_4DFFFFFF" android:gravity="center" android:id="@id/story_detail_index" android:layout_width="@dimen/ns_65_dp" android:layout_height="@dimen/ns_53_dp" android:layout_marginTop="@dimen/ns_f15p2_dp" android:text="02" android:layout_marginEnd="@dimen/ns_6_dp" android:letterSpacing="-0.08" app:defaultFontTypeface="true" />
+            </LinearLayout>
+            <ScrollView android:scrollbarSize="@dimen/scrollbar_width" android:scrollbarStyle="outsideOverlay" android:scrollbars="none" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/ns_f10_dp" android:layout_marginBottom="@dimen/ns_14_dp" android:overScrollMode="never" android:layout_marginStart="@dimen/ns_12_dp" android:layout_marginEnd="@dimen/ns_12_dp">
+                <TextView android:textSize="@dimen/ns_9_dp" android:textColor="@color/purple_D94E3DA5" android:gravity="center_vertical" android:autoLink="web" android:id="@id/detail_text" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+            </ScrollView>
+        </LinearLayout>
+    </LinearLayout>
+    <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_toEndOf="@id/story_detail_layout">
+        <RelativeLayout android:layout_gravity="start" android:id="@id/story_title" android:background="@mipmap/skin_pic_mojihuanzhuang_profilo" android:layout_width="@dimen/ns_112_dp" android:layout_height="@dimen/ns_20_dp" android:layout_marginRight="@dimen/ns_4_dp" android:layoutDirection="locale">
+            <cn.nubia.redmagickyi.view.StrokeTextView android:textSize="@dimen/ns_15_dp" android:textColor="@color/purple_FF7976FC" android:gravity="bottom" android:id="@id/more_privacy_data_title" android:layout_width="@dimen/ns_116_dp" android:layout_height="wrap_content" android:text="@string/redmagic_skin_mora_data_title" android:shadowRadius="1.0" app:defaultFontTypeface="true" app:shadowColor="@color/purple_D94E3DA5" app:shadowX="@dimen/ns_1_dp" app:shadowY="@dimen/ns_1_dp" />
+        </RelativeLayout>
+        <cn.nubia.redmagickyi.view.RecyclerViewEmptySupport android:id="@id/story_recycle_view" android:layout_width="@dimen/ns_200_dp" android:layout_height="wrap_content" android:layout_marginTop="@dimen/ns_2_dp" android:layout_below="@id/story_title" android:layoutDirection="locale" />
+    </LinearLayout>
+</RelativeLayout>

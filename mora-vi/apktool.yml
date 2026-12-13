@@ -1,0 +1,33 @@
+version: 2.10.0
+apkFileName: rm.apk
+isFrameworkApk: false
+usesFramework:
+  ids:
+  - 1
+  tag: null
+sdkInfo:
+  minSdkVersion: 29
+  targetSdkVersion: 29
+packageInfo:
+  forcedPackageId: 127
+  renameManifestPackage: null
+versionInfo:
+  versionCode: 10000
+  versionName: 14.0.000.2312180959
+resourcesAreCompressed: false
+sharedLibrary: false
+sparseResources: false
+doNotCompress:
+- resources.arsc
+- lib/arm64-v8a/libLive2DCubismCore.so
+- lib/arm64-v8a/lib_burst_generated.so
+- lib/arm64-v8a/libmain.so
+- lib/arm64-v8a/libil2cpp.so
+- lib/arm64-v8a/libopencv_java3.so
+- lib/arm64-v8a/libunity.so
+- lib/arm64-v8a/libmediapipe_jni.so
+- png
+- webp
+- assets/handedness.txt
+- mp3
+- mp4

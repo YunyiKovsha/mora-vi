@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:orientation="vertical" android:background="@color/wallpaperhub_toolbar_color_white_100" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <cn.nubia.redmagickyi.view.pageslider.PageContainer android:id="@id/layout_container" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <include android:id="@id/layout_download_controller" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" layout="@layout/layout_wallpaperhub_preview_statics_download_controller" />
+    <cn.nubia.redmagickyi.view.MarqueeView.MarqueeButton android:layout_gravity="bottom|center" android:id="@id/setting" android:visibility="visible" android:layout_marginBottom="@dimen/wallpaperhub_preview_commit_margin_bottom" android:text="@string/wallpaper_hub_preview_setting" style="@style/redmagic_button_commit" />
+    <FrameLayout android:id="@id/layout_error_panel" android:background="@mipmap/bg_otherpage" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <include android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="@dimen/wallpaperhub_toolbar_header_height" layout="@layout/layout_mainpage_no_network" />
+    </FrameLayout>
+    <include android:layout_width="wrap_content" android:layout_height="wrap_content" layout="@layout/layout_wallpaperhub_preview_toolbar" />
+</FrameLayout>

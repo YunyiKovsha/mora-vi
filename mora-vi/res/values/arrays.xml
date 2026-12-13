@@ -1,0 +1,211 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="alarm_days_of_week_fullname">
+        <item>Sunday</item>
+        <item>Monday</item>
+        <item>Tuesday</item>
+        <item>Wednesday</item>
+        <item>Thursday</item>
+        <item>Friday</item>
+        <item>Saturday</item>
+    </string-array>
+    <string-array name="alarm_month_array">
+        <item>January</item>
+        <item>February</item>
+        <item>March</item>
+        <item>April</item>
+        <item>May</item>
+        <item>June</item>
+        <item>July</item>
+        <item>August</item>
+        <item>September</item>
+        <item>October</item>
+        <item>November</item>
+        <item>December</item>
+    </string-array>
+    <string-array name="alarm_type">
+        <item>Date</item>
+        <item>Get up</item>
+        <item>Meal</item>
+        <item>Noon break</item>
+        <item>Alarm</item>
+        <item>Sleep</item>
+        <item>Exercise</item>
+        <item>Study</item>
+        <item>Drink water</item>
+    </string-array>
+    <string-array name="alarm_weeks">
+        <item>Sun</item>
+        <item>Mon</item>
+        <item>Tue</item>
+        <item>Wed</item>
+        <item>Thu</item>
+        <item>Fri</item>
+        <item>Sat</item>
+    </string-array>
+    <string-array name="model_info_key">
+        <item>Birthday</item>
+        <item>Height</item>
+        <item>Weight</item>
+        <item>Age</item>
+        <item>Blood type</item>
+    </string-array>
+    <string-array name="model_info_value">
+        <item>July 28, 2120</item>
+        <item>163cm</item>
+        <item>45kg</item>
+        <item>@string/care_user_type_secret</item>
+        <item>Ω</item>
+    </string-array>
+    <string-array name="model_story_describe">
+        <item>"By the end of the 21st century, the Earth population quickly exploded to 15 billion, which caused the Earth's resources to be nearly depleted and the environment on the brink of collapse. In order to survive, people keep looking for new planets that they could live on until they discover the \"α-5#\" Planet."</item>
+        <item>The new red energy source on the \"α-5#\" Planet is named the \"Energy Karma\". This energy source was rich in power. People started the global migration plan, \"Niravana\", which was completed in the early 2100s.</item>
+        <item>After migrating to the \"α-5#\" Planet, people began to call themselves \"Neo Human\". They formed \"the New Cosmic Development Alliance\" and built the new homeland. Meanwhile, development of the new energy source quickly commenced. But new things always carry unknown dangers...</item>
+        <item>The development of the new energy source was not smooth in the early stages. Explosions, which resulted in many casualties, often occurred. Some of those injured were affected by energy radiation, which made their bodily functions several times stronger. But their consciousness was irreversibly impaired, and they became extremely manic and difficult to control.</item>
+        <item>This attracted the attention of the anti-governmentalists who began experimenting with these crazy people with the intention of using the power of the \"Karma\" to transform human genes in order to create a coalition of frenetic warriors to overthrow the New Cosmic Development Alliance.</item>
+        <item>"It wasn't long before the New Cosmic Development Alliance noticed the study. It quickly suppressed the wrongdoers conducting human experiments and terminated this dangerous experiment before it got out of control."</item>
+        <item>The New Cosmic Development Alliance realized that Karma energy could cause extreme changes to the human body after this incident with human experimentation and established the \"Dittrin Research Institute\", which is dedicated to studying Karma energy, so that people can safely harness its power.</item>
+    </string-array>
+    <string-array name="model_story_describe_temp">
+        <item>The basic form of Karma energy is like a highly concentrated flame, which cannot be used directly. It needs the assistance of temperature control technology to be released safely. Under the leadership of Dittrin, the cooling technology of the Neo Human emerged.</item>
+        <item>The cooling technology based on ice and wind is the most advanced, and the corresponding refrigeration materials are also the most sophisticated. This energy control technology based on refrigeration is applied in various fields, such as power supply, medical care, weapon equipment and so on.</item>
+        <item>The exploitation of Karma energy has attracted the attention of unidentified extraterrestrial civilizations. Starting from 2130, they began to secretly contact \"α-5#\" Planet and quickly discovered the super energy on it. In 2132, they launched a series of resource plundering wars.</item>
+        <item>The New Cosmic Development Alliance decided to counterattack and appointed Orion as the commander to form and train an Red Magic Army. Among them, the \"Deuterium Vanguard Squad\" was the top-notch one, directly commanded by Orion.</item>
+        <item>"The outbreak of war made \"α-5#\" Planet no longer a peaceful place. At the same time, Neo Human's longing for the Earth deepened over time. They hoped to introduce Karma to the homeland and bring new life to Earth. The New Cosmic Development Alliance planned to send a team of warriors to Earth to carry out the \"Samsara Plan\", and Orion's daughter, Mora, was among them."</item>
+        <item>At the height of the wars, Mora was sent back to the 21st century Earth by her father using the newly developed time travel device. Orion hoped that Mora could use the technology of 100 years in the future to save the Earth at that time, and prevent it from falling into a future of resource depletion. In this way, there would be no need to go to \"α-5#\" Planet for survival, and there would be no experience of resource plundering wars.</item>
+        <item>During the time travel, the team encountered space-time distortion. Only Mora successfully arrived on Earth. However, her memories were damaged and she forgot many things, including how to use various devices and her father. But she did not forget her mission for the \"Samsara Plan\".</item>
+        <item>"After contacting and explaining her purpose to the humanity in the 21st Century, Mora used the future devices she carried to bring human technology to an unprecedented level. Although they did not have Karma energy, with Mora's help, humans gradually improved their efficiency in using Earth's energy resources and made their energy usage cleaner and cheaper."</item>
+        <item>"As a result, evil forces on Earth that hoped to monopolize energy resources began to stir up rumors about Mora. Although Mora had technology and physical abilities far beyond humans, she had no clue about her own origins and upbringing except for her mission. This increased some people's suspicion of this mysterious girl, and there were even rumors that she was a humanoid weapon sent by an extraterrestrial civilization to destroy human civilization."</item>
+        <item>Despite these rumors, the girl remained unwavering and firmly believed in the righteousness of her mission. With the help of supporters, she joined the Red Magic Academy and became a special advisor on energy issues. Mora also established a special action group, called the \"Red Magic Union\", where she served as the leader and members were referred to as executive officers, to help solve energy problems around the world.</item>
+        <item>"Over time, Mora's outstanding performance and leadership skills earned her the respect and support of many students. The Red Magic Union became an efficient and well-coordinated team, solving energy problems around the world and promoting the development of clean energy."</item>
+        <item>However, as the Red Magic Union rose to prominence and its influence expanded, the resistance of evil forces also escalated. Those who had once monopolized energy resources felt that their dominance was threatened, and they launched malicious attacks and obstacles against Mora and the Red Magic Union. The mastermind behind the dark forces attempted to manipulate public opinion, smear the image of the Red Magic Union, and even assassinate Mora to end her mission.</item>
+        <item>"In this situation, the members of the Red Magic Union were not afraid of challenges, and they used their wisdom and courage to resist the dark forces' conspiracies. Mora achieved victory over difficulties time and time again, through her extraordinary technology and determination. She not only continuously broke through in energy technology, but also actively advocated for a change in public awareness, making people aware of the importance of clean energy and promoting the concept of sustainable development."</item>
+        <item>"As time passed, the reputation of the Red Magic Union continued to rise, and they became an important force in solving the global energy crisis. Through technological advancements and human efforts, the Earth's energy supply gradually diversified, and humanity began to move towards a sustainable future."</item>
+        <item>In the long struggle against the dark forces, the Red Magic Union gradually uncovered the true purpose of the evil forces. It turned out that they were not just pursuing interests and power, but they had a larger plan behind them - they were trying to control the future of the entire planet by manipulating Karma energy, and to once again plunge humanity into a state of resource depletion and environmental collapse.</item>
+    </string-array>
+    <string-array name="model_story_title">
+        <item>Discover the α-5# Planet</item>
+        <item>The Beginning of a New Era</item>
+        <item>Birth of the Neo Human</item>
+        <item>The Cost of Karma Energy</item>
+        <item>Illegal Experiments</item>
+        <item>Crusade Against the Lawbreakers</item>
+        <item>Save the Day</item>
+        <item>Cooling Technology</item>
+        <item>Popularization of Technology</item>
+        <item>Interstellar Wars</item>
+        <item>Deuterium Vanguard Squad</item>
+        <item>Samsara Plan</item>
+        <item>Traveling Back to Earth in the Early 21st Century</item>
+        <item>The Cost of Time Travel</item>
+        <item>Helping Humanity in the 21st Century</item>
+        <item>"Mysterious Girl's Past"</item>
+        <item>Attic Faith</item>
+        <item>Red Magic Union</item>
+        <item>Assassination</item>
+        <item>Rise to the Challenge</item>
+        <item>New Energy Era</item>
+        <item>Evil Purpose</item>
+    </string-array>
+    <string-array name="nubia_months_full">
+        <item>1</item>
+        <item>2</item>
+        <item>3</item>
+        <item>4</item>
+        <item>5</item>
+        <item>6</item>
+        <item>7</item>
+        <item>8</item>
+        <item>9</item>
+        <item>10</item>
+        <item>11</item>
+        <item>12</item>
+    </string-array>
+    <string-array name="nubia_months_short">
+        <item>1</item>
+        <item>2</item>
+        <item>3</item>
+        <item>4</item>
+        <item>5</item>
+        <item>6</item>
+        <item>7</item>
+        <item>8</item>
+        <item>9</item>
+        <item>10</item>
+        <item>11</item>
+        <item>12</item>
+    </string-array>
+    <string-array name="nubia_weeks_full">
+        <item>周日</item>
+        <item>周一</item>
+        <item>周二</item>
+        <item>周三</item>
+        <item>周四</item>
+        <item>周五</item>
+        <item>周六</item>
+    </string-array>
+    <string-array name="nubia_weeks_short">
+        <item>周日</item>
+        <item>周一</item>
+        <item>周二</item>
+        <item>周三</item>
+        <item>周四</item>
+        <item>周五</item>
+        <item>周六</item>
+    </string-array>
+    <string-array name="redmagic_broadcast_game_cf_scene">
+        <item>进入对战</item>
+        <item>敌方安放C4</item>
+        <item>我方安放C4</item>
+        <item>C4即将爆炸提醒</item>
+        <item>主力枪械剩余子弹少于5发</item>
+    </string-array>
+    <string-array name="redmagic_broadcast_game_codm_scene">
+        <item>进入对战</item>
+        <item>装弹提醒</item>
+        <item>敌方安放炸弹</item>
+        <item>我方安放炸弹</item>
+        <item>拆除炸弹成功</item>
+    </string-array>
+    <string-array name="redmagic_broadcast_game_genshin_scene">
+        <item>玩家进入游戏</item>
+        <item>过渡动画加载</item>
+        <item>有人申请进入世界</item>
+    </string-array>
+    <string-array name="redmagic_broadcast_game_king_scene">
+        <item>复活倒计时</item>
+        <item>红蓝buff刷新提示</item>
+        <item>龙王刷新提示</item>
+        <item>主宰暴君刷新提示</item>
+    </string-array>
+    <string-array name="redmagic_broadcast_game_lolm_scene">
+        <item>复活倒计时</item>
+        <item>插眼技能刷新提示</item>
+        <item>买装备提醒</item>
+    </string-array>
+    <string-array name="redmagic_broadcast_game_peace_scene">
+        <item>决赛圈开启提示</item>
+        <item>低血量提示</item>
+        <item>战场低于75人数提示</item>
+        <item>战场低于50人数提示</item>
+        <item>战场低于25人数提示</item>
+        <item>战场低于10人数提示</item>
+        <item>提醒进入安全区</item>
+    </string-array>
+    <string-array name="tec_center_footer">
+        <item>While charging your device, let Mora enter the Energy Replenishment Compartment to resupply. You can still see how she looks inside.</item>
+        <item>Once enabled, set the alarm clock between 4:00 and 10:00 AM, and you will be awakened by Mora.</item>
+        <item>"When your device's battery level falls below a certain value, Mora will immediately alert you to avoid sudden power outages."</item>
+        <item>Mora will appear on your desktop and you can interact with her more closely at any time! (Tap on the image to enter the desktop settings)</item>
+        <item>@string/pet_descr</item>
+        <item>Let Mora remind you of every important moment!</item>
+    </string-array>
+    <string-array name="tec_center_header">
+        <item>Energy Replenishment</item>
+        <item>Mora Awakening</item>
+        <item>Low battery Alert</item>
+        <item>Homescreen Interactive Mora</item>
+        <item>@string/pet_title</item>
+        <item>@string/alarm_redmagickyi</item>
+    </string-array>
+</resources>

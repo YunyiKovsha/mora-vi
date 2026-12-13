@@ -1,0 +1,324 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?><manifest xmlns:android="http://schemas.android.com/apk/res/android" android:compileSdkVersion="29" android:compileSdkVersionCodename="10" android:installLocation="preferExternal" package="cn.nubia.redmagickyi" platformBuildVersionCode="29" platformBuildVersionName="10">
+    <supports-screens android:anyDensity="true" android:largeScreens="true" android:normalScreens="true" android:smallScreens="true" android:xlargeScreens="true"/>
+    <uses-feature android:glEsVersion="0x00030000"/>
+    <uses-feature android:name="android.hardware.vulkan.version" android:required="false"/>
+    <uses-feature android:name="android.hardware.touchscreen" android:required="false"/>
+    <uses-feature android:name="android.hardware.touchscreen.multitouch" android:required="false"/>
+    <uses-feature android:name="android.hardware.touchscreen.multitouch.distinct" android:required="false"/>
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED"/>
+    <uses-permission android:name="android.permission.WAKE_LOCK"/>
+    <uses-permission android:name="com.android.alarm.permission.SET_ALARM"/>
+    <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM"/>
+    <uses-permission android:name="android.permission.USE_EXACT_ALARM"/>
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION"/>
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE"/>
+    <uses-permission android:name="android.permission.CAMERA"/>
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE"/>
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"/>
+    <uses-permission android:name="android.permission.GET_TASKS"/>
+    <uses-permission android:name="android.permission.VIBRATE"/>
+    <uses-permission android:name="android.permission.WRITE_SECURE_SETTINGS"/>
+    <uses-permission android:name="android.permission.WAKE_LOCK"/>
+    <uses-permission android:name="android.permission.MANAGE_ACCOUNT"/>
+    <uses-permission android:name="nubia.permission.nbservice"/>
+    <uses-permission android:name="nubia.permission.nbaccountservice"/>
+    <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES"/>
+    <uses-permission android:name="android.permission.REQUEST_DELETE_PACKAGES"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE"/>
+    <uses-permission android:name="cn.nubia.permission.BIND_DATA_COLLECTION"/>
+    <uses-permission android:name="android.permission.READ_WALLPAPER_INTERNAL"/>
+    <uses-permission android:name="android.permission.SET_WALLPAPER"/>
+    <uses-permission android:name="android.permission.BIND_WALLPAPER"/>
+    <uses-permission android:name="android.permission.SET_WALLPAPER_COMPONENT"/>
+    <uses-feature android:name="android.software.live_wallpaper"/>
+    <uses-permission android:name="cn.nubia.launcher.permission.READ_SETTINGS"/>
+    <uses-permission android:name="cn.nubia.launcher.permission.WRITE_SETTINGS"/>
+    <uses-permission android:name="android.permission.START_ACTIVITIES_FROM_BACKGROUND"/>
+    <uses-permission android:name="android.permission.CHANGE_NETWORK_STATE"/>
+    <uses-permission android:name="android.permission.CHANGE_WIFI_STATE"/>
+    <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW"/>
+    <uses-permission android:name="android.permission.BLUETOOTH"/>
+    <uses-permission android:name="android.permission.BLUETOOTH_ADMIN"/>
+    <uses-permission android:name="android.permission.READ_MEDIA_AUDIO"/>
+    <uses-permission android:name="android.permission.READ_MEDIA_IMAGES"/>
+    <uses-permission android:name="android.permission.READ_MEDIA_VIDEO"/>
+    <uses-permission android:name="launchermfv.permission.nubia"/>
+    <uses-permission android:name="launchermfv.permission.DYNAMIC_SHOW_HIDDEN_APPS"/>
+    <uses-permission android:name="launchermfv.permission.USE_BACKUP_RESTORE"/>
+    <uses-permission android:name="com.android.launcher.permission.INSTALL_SHORTCUT"/>
+    <queries>
+        <package android:name="com.zte.mifavor.launcher"/>
+        <package android:name="cn.nubia.accounts"/>
+        <package android:name="cn.nubia.usercenter"/>
+    </queries>
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-feature android:name="android.hardware.camera" android:required="false"/>
+    <uses-feature android:name="android.hardware.camera.autofocus" android:required="false"/>
+    <uses-feature android:name="android.hardware.camera.front" android:required="false"/>
+    <application android:allowBackup="false" android:appComponentFactory="androidx.core.app.CoreComponentFactory" android:extractNativeLibs="true" android:icon="@mipmap/ic_launcher" android:label="@string/app_name" android:name="cn.nubia.redmagickyi.redmagicapp.RedmagickyiApplication" android:requestLegacyExternalStorage="true" android:resizeableActivity="false" android:supportsRtl="true" android:theme="@style/UnityThemeSelector.Translucent" android:usesCleartextTraffic="true">
+        <activity android:configChanges="density|fontScale|keyboard|keyboardHidden|layoutDirection|locale|mcc|mnc|navigation|orientation|screenLayout|screenSize|smallestScreenSize|touchscreen|uiMode" android:enabled="false" android:excludeFromRecents="false" android:exported="true" android:name="cn.nubia.redmagickyi.shortcut.LauncherActivity" android:process=":appRestartService" android:screenOrientation="sensorLandscape" android:theme="@style/BaseLandscapeActivityTheme">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+            </intent-filter>
+        </activity>
+        <activity android:configChanges="density|fontScale|keyboard|keyboardHidden|layoutDirection|locale|mcc|mnc|navigation|orientation|screenLayout|screenSize|smallestScreenSize|touchscreen|uiMode" android:excludeFromRecents="true" android:exported="true" android:finishOnTaskLaunch="true" android:launchMode="singleTop" android:name="cn.nubia.redmagickyi.redmagicapp.RedmagicKyiActivity" android:screenOrientation="behind" android:theme="@style/HomePageLandscapeActivityTheme">
+            <meta-data android:name="assetChangeRelaunch" android:value="true"/>
+        </activity>
+        <activity android:configChanges="keyboardHidden|screenSize|uiMode" android:exported="true" android:launchMode="singleTop" android:name="cn.nubia.redmagickyi.guide.activity.RedmagicStartActivity" android:screenOrientation="portrait" android:theme="@style/HomePageLandscapeActivityTheme">
+            <meta-data android:name="assetChangeRelaunch" android:value="true"/>
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="intent.action.redmagickyi.main"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:configChanges="density|fontScale|keyboard|keyboardHidden|layoutDirection|locale|mcc|mnc|navigation|orientation|screenLayout|screenSize|smallestScreenSize|touchscreen|uiMode" android:hardwareAccelerated="false" android:name="cn.nubia.redmagickyi.redmagicapp.VideoPlayerActivity" android:screenOrientation="portrait" android:theme="@style/BaseLandscapeActivityTheme"/>
+        <activity android:configChanges="density|fontScale|keyboard|keyboardHidden|layoutDirection|locale|mcc|mnc|navigation|orientation|screenLayout|screenSize|smallestScreenSize|touchscreen|uiMode" android:hardwareAccelerated="false" android:name="cn.nubia.redmagickyi.powercharge.PowerChargeVideoPlayerActivity" android:screenOrientation="portrait" android:theme="@style/BaseLandscapeActivityTheme"/>
+        <activity android:configChanges="density|fontScale|keyboard|keyboardHidden|layoutDirection|locale|mcc|mnc|navigation|orientation|screenLayout|screenSize|smallestScreenSize|touchscreen|uiMode" android:directBootAware="true" android:excludeFromRecents="true" android:exported="true" android:launchMode="singleInstance" android:name="cn.nubia.redmagickyi.redmagicapp.PowerChargeActivity" android:process=":powercharge" android:screenOrientation="portrait" android:showOnLockScreen="true" android:showWhenLocked="true" android:taskAffinity="cn.nubia.redmagickyi.powercharge" android:theme="@style/LockedScreenLandscapeActivityTheme">
+            <intent-filter>
+                <action android:name="intent.action.redmagickyi.power"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:configChanges="density|fontScale|keyboard|keyboardHidden|layoutDirection|locale|mcc|mnc|navigation|orientation|screenLayout|screenSize|smallestScreenSize|touchscreen|uiMode" android:directBootAware="true" android:excludeFromRecents="true" android:exported="true" android:launchMode="singleInstance" android:name="cn.nubia.redmagickyi.redmagicapp.AlarmClockActivity" android:process=":alarmclock" android:screenOrientation="portrait" android:showOnLockScreen="true" android:showWhenLocked="true" android:taskAffinity="cn.nubia.redmagickyi.alarmclock" android:theme="@style/LockedScreenLandscapeActivityTheme">
+            <intent-filter>
+                <action android:name="intent.action.redmagickyi.clock"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:configChanges="density|fontScale|keyboard|keyboardHidden|layoutDirection|locale|mcc|mnc|navigation|orientation|screenLayout|screenSize|smallestScreenSize|touchscreen|uiMode" android:excludeFromRecents="true" android:exported="true" android:launchMode="singleInstance" android:name="cn.nubia.redmagickyi.redmagicapp.RedmagicCallActivity" android:process=":call" android:screenOrientation="portrait" android:taskAffinity="cn.nubia.redmagickyi.call" android:theme="@style/RedmagicCallPortraitActivityTheme">
+            <intent-filter>
+                <action android:name="cn.nubia.redmagic.call"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:configChanges="density|fontScale|keyboard|keyboardHidden|layoutDirection|locale|mcc|mnc|navigation|orientation|screenLayout|screenSize|smallestScreenSize|touchscreen|uiMode" android:name="cn.nubia.redmagickyi.playmate.RedmagicPlaymate" android:screenOrientation="behind" android:theme="@style/BaseLandscapeActivityTheme"/>
+        <meta-data android:name="unity.builder" android:value="\ 12369987929105"/>
+        <service android:exported="false" android:name="cn.nubia.upgrade.service.UpgradeService" android:process=":cn.nubia.upgradeService"/>
+        <service android:exported="false" android:name="cn.nubia.upgrade.service.UpgradeJobService" android:permission="android.permission.BIND_JOB_SERVICE" android:process=":cn.nubia.upgradeService"/>
+        <service android:directBootAware="true" android:exported="false" android:name="cn.nubia.redmagickyi.redmagicapp.RedmagicKyiRestartService" android:process=":appRestartService"/>
+        <service android:directBootAware="true" android:exported="false" android:name="cn.nubia.redmagickyi.redmagicapp.AlarmClockTrackNotifyService" android:process=":alarmclock.trackNotifyService"/>
+        <service android:directBootAware="true" android:enabled="true" android:exported="true" android:label="@string/app_name" android:name="cn.nubia.redmagickyi.wallpaper.WallPaperUnityService" android:permission="android.permission.BIND_WALLPAPER" android:process="cn.nubia.redmagickyi.wallpaper">
+            <intent-filter>
+                <action android:name="android.service.wallpaper.WallpaperService"/>
+            </intent-filter>
+            <meta-data android:name="android.service.wallpaper" android:resource="@xml/wallpaper"/>
+            <meta-data android:name="process.name" android:value="cn.nubia.redmagickyi.wallpaper"/>
+        </service>
+        <service android:directBootAware="true" android:enabled="true" android:exported="true" android:label="@string/app_name" android:name="cn.nubia.redmagickyi.wallpaper.hub.inspired.service.WallPaperUnityService" android:permission="android.permission.BIND_WALLPAPER" android:process="cn.nubia.redmagickyi.wallpaper">
+            <intent-filter>
+                <action android:name="android.service.wallpaper.WallpaperService"/>
+            </intent-filter>
+            <meta-data android:name="android.service.wallpaper" android:resource="@xml/wallpaper"/>
+            <meta-data android:name="process.name" android:value="cn.nubia.redmagickyi.wallpaper"/>
+        </service>
+        <activity android:configChanges="density|fontScale|keyboard|keyboardHidden|layoutDirection|locale|mcc|mnc|navigation|orientation|screenLayout|screenSize|smallestScreenSize|touchscreen|uiMode" android:excludeFromRecents="true" android:exported="true" android:launchMode="singleTop" android:name="cn.nubia.redmagickyi.mainpage.wallpaperhub.inspired.activity.WallPaperUnityActivity" android:process=":wallpaper" android:screenOrientation="portrait" android:taskAffinity="cn.nubia.redmagickyi.wallpaper" android:theme="@style/WallPaperLandscapeActivityTheme">
+            <intent-filter>
+                <action android:name="intent.action.redmagickyi.wallpaper"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:configChanges="density|fontScale|keyboard|keyboardHidden|layoutDirection|locale|mcc|mnc|navigation|orientation|screenLayout|screenSize|smallestScreenSize|touchscreen|uiMode" android:name="cn.nubia.redmagickyi.care.ui.RedMagicCare" android:screenOrientation="behind" android:theme="@style/BaseLandscapeActivityTheme">
+            <meta-data android:name="assetChangeRelaunch" android:value="true"/>
+        </activity>
+        <activity android:configChanges="density|fontScale|keyboard|keyboardHidden|layoutDirection|locale|mcc|mnc|navigation|orientation|screenLayout|screenSize|smallestScreenSize|touchscreen|uiMode" android:excludeFromRecents="true" android:exported="true" android:name="cn.nubia.redmagickyi.ar.ui.LiveSettingsActivity" android:screenOrientation="behind" android:taskAffinity="cn.nubia.redmagickyi.magickyilive.setting" android:theme="@style/BaseLandscapeActivityTheme">
+            <meta-data android:name="assetChangeRelaunch" android:value="true"/>
+            <intent-filter>
+                <action android:name="android.service.quicksettings.action.QS_TILE_PREFERENCES"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:configChanges="density|fontScale|keyboard|keyboardHidden|layoutDirection|locale|mcc|mnc|navigation|orientation|screenLayout|screenSize|smallestScreenSize|touchscreen|uiMode" android:excludeFromRecents="true" android:exported="true" android:launchMode="singleInstance" android:name="cn.nubia.redmagickyi.ar.ui.ARCameraActivity" android:process=":magickyiarcamera" android:screenOrientation="portrait" android:taskAffinity="cn.nubia.redmagickyi.magickyiarcamera" android:theme="@style/WallPaperLandscapeActivityTheme">
+            <intent-filter>
+                <action android:name="intent.action.redmagickyi.arcamera"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:name="cn.nubia.redmagickyi.user.ui.NubiaLoginActivity" android:screenOrientation="portrait" android:theme="@style/Theme.User"/>
+        <activity android:name="cn.nubia.redmagickyi.user.ui.AccountUserCenterActivity" android:screenOrientation="portrait" android:theme="@style/Theme.User"/>
+        <activity android:name="cn.nubia.redmagickyi.user.ui.RegisterActivity" android:screenOrientation="portrait" android:theme="@style/Theme.User" android:windowSoftInputMode="adjustPan"/>
+        <activity android:name="cn.nubia.redmagickyi.user.ui.VerifyCodeActivity" android:screenOrientation="portrait" android:theme="@style/Theme.User"/>
+        <activity android:name="cn.nubia.redmagickyi.user.ui.ForgetPswActivity" android:screenOrientation="portrait" android:theme="@style/Theme.User"/>
+        <activity android:name="cn.nubia.redmagickyi.user.ui.WebActivity" android:screenOrientation="portrait" android:theme="@style/Theme.User"/>
+        <activity android:name="cn.nubia.redmagickyi.user.ui.PrivacyStatementActivity" android:screenOrientation="portrait" android:theme="@style/Theme.User.Translucent"/>
+        <activity android:name="cn.nubia.redmagickyi.user.ui.ModifyPhoneNumberActivity" android:screenOrientation="portrait" android:theme="@style/Theme.User"/>
+        <activity android:name="cn.nubia.redmagickyi.user.ui.ModifyPasswordActivity" android:screenOrientation="portrait" android:theme="@style/Theme.User"/>
+        <activity android:configChanges="density|fontScale|keyboard|keyboardHidden|layoutDirection|locale|mcc|mnc|navigation|orientation|screenLayout|screenSize|smallestScreenSize|touchscreen|uiMode" android:excludeFromRecents="true" android:exported="true" android:launchMode="singleInstance" android:name="cn.nubia.redmagickyi.pose.pc.PoseActivity" android:process="cn.nubia.redmagickyi.magickyilive.pc.service" android:screenOrientation="portrait" android:taskAffinity="cn.nubia.redmagickyi.magickyilive" android:theme="@style/PoseTranslucent">
+            <intent-filter>
+                <action android:name="intent.action.redmagickyi.pose"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <meta-data android:name="process.name" android:value="cn.nubia.redmagickyi.magickyilive.pc.service"/>
+        </activity>
+        <provider android:authorities="cn.nubia.redmagickyi.FileProvider" android:exported="false" android:grantUriPermissions="true" android:name="androidx.core.content.FileProvider">
+            <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/upgrade_filepaths"/>
+        </provider>
+        <meta-data android:name="unique_key" android:value="100132"/>
+        <receiver android:exported="true" android:name="cn.nubia.redmagickyi.commonui.nubia.owlsysaction.OwlSysCvReceiver">
+            <intent-filter>
+                <action android:name="cn.nubia.owlsystem.firstbootdayaction"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="com.zte.analytics.action.FIRST_BOOT"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="com.zte.analytics.action.ONE_DAY"/>
+            </intent-filter>
+        </receiver>
+        <service android:name="cn.nubia.redmagickyi.commonui.nubia.owlsysaction.OwlSysCvInitService"/>
+        <receiver android:name="cn.nubia.redmagickyi.shortcut.broadcast.ShortcutBroadcast"/>
+        <service android:exported="true" android:icon="@drawable/ic_ar_live_icon" android:label="@string/redmagic_live_text" android:name="cn.nubia.redmagickyi.ar.service.RedMagicLiveTileService" android:permission="android.permission.BIND_QUICK_SETTINGS_TILE">
+            <intent-filter>
+                <action android:name="android.service.quicksettings.action.QS_TILE"/>
+            </intent-filter>
+        </service>
+        <activity android:configChanges="density|fontScale|keyboard|keyboardHidden|layoutDirection|locale|mcc|mnc|navigation|orientation|screenLayout|screenSize|smallestScreenSize|touchscreen|uiMode" android:excludeFromRecents="true" android:exported="true" android:launchMode="singleInstance" android:name="cn.nubia.redmagickyi.ar.ui.RedMagicLiveQuickActivity" android:theme="@style/Theme.AppCompat.Dialog">
+            <intent-filter>
+                <action android:name="intent.action.redmagickyi.live"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <service android:exported="false" android:label="@string/app_name" android:name="cn.nubia.redmagickyi.pose.mobile.service.MobileLiveService" android:process="cn.nubia.redmagickyi.magickyilive.mobile.service">
+            <meta-data android:name="process.name" android:value="cn.nubia.redmagickyi.magickyilive.mobile.service"/>
+        </service>
+        <activity android:configChanges="density|fontScale|keyboard|keyboardHidden|layoutDirection|locale|mcc|mnc|navigation|orientation|screenLayout|screenSize|smallestScreenSize|touchscreen|uiMode" android:excludeFromRecents="true" android:exported="false" android:label="@string/app_name" android:launchMode="singleInstance" android:name="cn.nubia.redmagickyi.pose.mobile.MobileLiveProxyActivity" android:process="cn.nubia.redmagickyi.magickyilive.mobile.service" android:taskAffinity="cn.nubia.redmagickyi.magickyilive.mobile.service" android:theme="@style/LiveLandscapeActivityTheme">
+            <meta-data android:name="process.name" android:value="cn.nubia.redmagickyi.magickyilive.mobile.service"/>
+        </activity>
+        <receiver android:enabled="true" android:exported="true" android:name="cn.nubia.redmagickyi.pose.mobile.service.LiveBroadCastReceiver">
+            <intent-filter>
+                <action android:name="intent.action.redmagickyi.pose.livemode"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="intent.action.redmagickyi.pose.mobile.recreate"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="intent.action.redmagickyi.pose.settings.changed"/>
+            </intent-filter>
+        </receiver>
+        <activity android:configChanges="density|fontScale|keyboard|keyboardHidden|layoutDirection|locale|mcc|mnc|navigation|orientation|screenLayout|screenSize|smallestScreenSize|touchscreen|uiMode" android:excludeFromRecents="true" android:exported="true" android:label="@string/app_name" android:launchMode="singleInstance" android:name="cn.nubia.redmagickyi.pose.mobile.MobileLiveActivity" android:process="cn.nubia.redmagickyi.magickyilive.mobile" android:taskAffinity="cn.nubia.redmagickyi.magickyilive.mobile" android:theme="@style/LiveLandscapeActivityTheme">
+            <intent-filter>
+                <action android:name="intent.action.redmagickyi.pose.mobile"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:configChanges="density|fontScale|keyboard|keyboardHidden|layoutDirection|locale|mcc|mnc|navigation|orientation|screenLayout|screenSize|smallestScreenSize|touchscreen|uiMode" android:name="cn.nubia.redmagickyi.mainpage.dancestudio.ui.activity.DanceStudioActivity" android:screenOrientation="behind" android:theme="@style/BaseLandscapeActivityTheme">
+            <meta-data android:name="assetChangeRelaunch" android:value="true"/>
+        </activity>
+        <activity android:configChanges="density|fontScale|keyboard|keyboardHidden|layoutDirection|locale|mcc|mnc|navigation|orientation|screenLayout|screenSize|smallestScreenSize|touchscreen|uiMode" android:name="cn.nubia.redmagickyi.mainpage.dancestudio.ui.activity.DanceStudioListActivity" android:screenOrientation="behind" android:theme="@style/BaseLandscapeActivityTheme">
+            <meta-data android:name="assetChangeRelaunch" android:value="true"/>
+        </activity>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:exported="true" android:name="cn.nubia.redmagickyi.crop.VideoEditorActivity" android:process=":mediaeditor" android:screenOrientation="sensorPortrait" android:theme="@style/EditorActivityTheme">
+            <intent-filter>
+                <action android:name="nubia.intent.mediaeditor"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="nubia.intent.mediaeditor"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:mimeType="vnd.android.cursor.dir/video"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="nubia.intent.mediaeditor"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:mimeType="video/avc"/>
+                <data android:mimeType="video/mp4"/>
+                <data android:mimeType="video/*"/>
+            </intent-filter>
+        </activity>
+        <service android:directBootAware="true" android:enabled="true" android:exported="true" android:label="@string/app_name" android:name="cn.nubia.redmagickyi.wallpaper.hub.dynamic.service.VideoWallpaperService" android:permission="android.permission.BIND_WALLPAPER" android:process="cn.nubia.redmagickyi.wallpaper.VideoWallpaperService">
+            <intent-filter>
+                <action android:name="android.service.wallpaper.WallpaperService"/>
+            </intent-filter>
+            <meta-data android:name="android.service.wallpaper" android:resource="@xml/wallpaper"/>
+            <meta-data android:name="process.name" android:value="cn.nubia.redmagickyi.wallpaper.VideoWallpaperService"/>
+        </service>
+        <service android:directBootAware="true" android:enabled="true" android:exported="true" android:label="@string/app_name" android:name="cn.nubia.redmagickyi.wallpaper.hub.dynamic.service.OtherVideoWallpaperService" android:permission="android.permission.BIND_WALLPAPER" android:process="cn.nubia.redmagickyi.wallpaper.OtherVideoWallpaperService">
+            <intent-filter>
+                <action android:name="android.service.wallpaper.WallpaperService"/>
+            </intent-filter>
+            <meta-data android:name="android.service.wallpaper" android:resource="@xml/wallpaper"/>
+            <meta-data android:name="process.name" android:value="cn.nubia.redmagickyi.wallpaper.OtherVideoWallpaperService"/>
+        </service>
+        <activity android:configChanges="density|fontScale|keyboard|keyboardHidden|layoutDirection|locale|mcc|mnc|navigation|orientation|screenLayout|screenSize|smallestScreenSize|touchscreen|uiMode" android:excludeFromRecents="true" android:launchMode="singleTop" android:name="cn.nubia.redmagickyi.mainpage.wallpaperhub.inspired.activity.WallPaperUnityProxyActivity" android:process=":wallpaper.proxy" android:screenOrientation="portrait" android:taskAffinity="cn.nubia.redmagickyi.wallpaper.proxy" android:theme="@style/WallPaperLandscapeActivityTheme">
+            <meta-data android:name="assetChangeRelaunch" android:value="true"/>
+        </activity>
+        <activity android:configChanges="density|fontScale|keyboard|keyboardHidden|layoutDirection|locale|mcc|mnc|navigation|orientation|screenLayout|screenSize|smallestScreenSize|touchscreen|uiMode" android:launchMode="singleTask" android:name="cn.nubia.redmagickyi.mainpage.main.activity.MainPageActivity" android:screenOrientation="behind" android:theme="@style/MainPageActivityTheme">
+            <meta-data android:name="assetChangeRelaunch" android:value="true"/>
+        </activity>
+        <activity android:configChanges="density|fontScale|keyboard|keyboardHidden|layoutDirection|locale|mcc|mnc|navigation|orientation|screenLayout|screenSize|smallestScreenSize|touchscreen|uiMode" android:exported="true" android:name="cn.nubia.redmagickyi.mainpage.main.activity.MainPageProxyActivity" android:screenOrientation="portrait" android:theme="@style/MainPageProxyActivityTheme">
+            <meta-data android:name="assetChangeRelaunch" android:value="true"/>
+            <intent-filter>
+                <action android:name="intent.action.redmagickyi.wallpaperhub"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:configChanges="density|fontScale|keyboard|keyboardHidden|layoutDirection|locale|mcc|mnc|navigation|orientation|screenLayout|screenSize|smallestScreenSize|touchscreen|uiMode" android:name="cn.nubia.redmagickyi.mainpage.wallpaperhub.statics.activity.StaticsPreviewActivity" android:screenOrientation="portrait" android:theme="@style/BaseLandscapeActivityTheme">
+            <meta-data android:name="assetChangeRelaunch" android:value="true"/>
+        </activity>
+        <activity android:configChanges="density|fontScale|keyboard|keyboardHidden|layoutDirection|locale|mcc|mnc|navigation|orientation|screenLayout|screenSize|smallestScreenSize|touchscreen|uiMode" android:name="cn.nubia.redmagickyi.mainpage.wallpaperhub.dynamic.activity.DynamicPreviewActivity" android:screenOrientation="portrait" android:theme="@style/BaseLandscapeActivityTheme">
+            <meta-data android:name="assetChangeRelaunch" android:value="true"/>
+        </activity>
+        <receiver android:exported="true" android:name="cn.nubia.redmagickyi.receiver.LocalerReceiver">
+            <intent-filter>
+                <action android:name="android.intent.action.LOCALE_CHANGED"/>
+            </intent-filter>
+        </receiver>
+        <service android:directBootAware="true" android:enabled="true" android:exported="true" android:label="@string/app_name" android:name="cn.nubia.redmagickyi.wallpaper.hub.desktoppet.service.WallPaperPetService" android:permission="android.permission.BIND_WALLPAPER" android:process="cn.nubia.redmagickyi.petwallpaper">
+            <intent-filter>
+                <action android:name="android.service.wallpaper.WallpaperService"/>
+            </intent-filter>
+            <meta-data android:name="android.service.wallpaper" android:resource="@xml/wallpaper"/>
+            <meta-data android:name="process.name" android:value="cn.nubia.redmagickyi.petwallpaper"/>
+        </service>
+        <activity android:configChanges="density|fontScale|keyboard|keyboardHidden|layoutDirection|locale|mcc|mnc|navigation|orientation|screenLayout|screenSize|smallestScreenSize|touchscreen|uiMode" android:excludeFromRecents="true" android:exported="true" android:launchMode="singleTop" android:name="cn.nubia.redmagickyi.desktoppet.WallPaperPetActivity" android:process=":petwallpaper" android:screenOrientation="portrait" android:taskAffinity="cn.nubia.redmagickyi.petwallpaper" android:theme="@style/WallPaperLandscapeActivityTheme">
+            <intent-filter>
+                <action android:name="intent.action.redmagickyi.petwallpaper"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <receiver android:enabled="true" android:exported="false" android:name="cn.nubia.redmagickyi.alarm.receiver.RedMagicAlarmReceiver">
+            <intent-filter>
+                <action android:name="cn.nubia.redmagickyi.Alarm_single"/>
+                <action android:name="cn.nubia.redmagickyi.Alarm_repeat"/>
+                <action android:name="cn.nubia.redmagickyi.Alarm_cycle"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:enabled="true" android:exported="true" android:name="cn.nubia.redmagickyi.alarm.receiver.BootReceiver">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED"/>
+                <action android:name="android.intent.action.LOCKED_BOOT_COMPLETED"/>
+                <action android:name="android.intent.action.TIME_SET"/>
+                <action android:name="android.intent.action.TIMEZONE_CHANGED"/>
+                <action android:name="LOCALE_CHANGED"/>
+                <action android:name="APP_DATA_CLEAR"/>
+            </intent-filter>
+        </receiver>
+        <activity android:configChanges="density|fontScale|keyboard|keyboardHidden|layoutDirection|locale|mcc|mnc|navigation|orientation|screenLayout|screenSize|smallestScreenSize|touchscreen|uiMode" android:name="cn.nubia.redmagickyi.alarm.ui.AlarmEditorActivity" android:process=":alarmeditor" android:screenOrientation="behind" android:taskAffinity="cn.nubia.redmagickyi.alarmeditor" android:theme="@style/BaseLandscapeActivityTheme"/>
+        <activity android:configChanges="density|fontScale|keyboard|keyboardHidden|layoutDirection|locale|mcc|mnc|navigation|orientation|screenLayout|screenSize|smallestScreenSize|touchscreen|uiMode" android:exported="true" android:launchMode="singleTop" android:name="cn.nubia.redmagickyi.alarm.ui.AlarmListActivity" android:screenOrientation="behind" android:theme="@style/BaseLandscapeActivityTheme"/>
+        <activity android:configChanges="density|fontScale|keyboard|keyboardHidden|layoutDirection|locale|mcc|mnc|navigation|orientation|screenLayout|screenSize|smallestScreenSize|touchscreen|uiMode" android:directBootAware="true" android:excludeFromRecents="true" android:exported="true" android:launchMode="singleInstance" android:name="cn.nubia.redmagickyi.alarm.ui.RedmagicAlarmClockActivity" android:process=":redmagicalarmclock" android:screenOrientation="portrait" android:showOnLockScreen="true" android:showWhenLocked="true" android:taskAffinity="cn.nubia.redmagickyi.redmagicalarm" android:theme="@style/LockedScreenLandscapeActivityTheme">
+            <intent-filter>
+                <action android:name="intent.action.redmagickyi.alarm"/>
+            </intent-filter>
+        </activity>
+        <activity android:name="androidx.core.splashscreen.test.SplashScreenAppCompatTestActivity"/>
+        <activity android:configChanges="density|fontScale|keyboard|keyboardHidden|layoutDirection|locale|mcc|mnc|navigation|orientation|screenLayout|screenSize|smallestScreenSize|touchscreen|uiMode" android:hardwareAccelerated="false" android:launchMode="singleTask" android:name="com.unity3d.player.UnityPlayerActivity" android:resizeableActivity="false" android:screenOrientation="sensorLandscape" android:theme="@style/UnityThemeSelector">
+            <meta-data android:name="unityplayer.UnityActivity" android:value="true"/>
+        </activity>
+        <meta-data android:name="unity.splash-mode" android:value="0"/>
+        <meta-data android:name="unity.splash-enable" android:value="true"/>
+        <meta-data android:name="unity.allow-resizable-window" android:value="false"/>
+        <meta-data android:name="notch.config" android:value="portrait|landscape"/>
+        <meta-data android:name="unity.build-id" android:value="36348d70-c78e-4e01-a935-682156358fed"/>
+        <service android:exported="false" android:name="com.google.android.datatransport.runtime.backends.TransportBackendDiscovery">
+            <meta-data android:name="backend:com.google.android.datatransport.cct.CctBackendFactory" android:value="cct"/>
+        </service>
+        <service android:exported="false" android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService" android:permission="android.permission.BIND_JOB_SERVICE"/>
+        <receiver android:exported="false" android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver"/>
+        <meta-data android:name="buildFlavor" android:value="RedmagicOSInter"/>
+        <meta-data android:name="CommitId" android:value="5ce80ee0"/>
+    </application>
+</manifest>
