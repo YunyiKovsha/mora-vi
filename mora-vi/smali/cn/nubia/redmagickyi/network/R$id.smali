@@ -645,13 +645,9 @@
 
 .field public static final tag_unhandled_key_listeners:I = 0x7f0903af
 
-.field public static final test_checkbox_android_button_tint:I = 0x7f0903b2
 
-.field public static final test_checkbox_app_button_tint:I = 0x7f0903b3
 
-.field public static final test_radiobutton_android_button_tint:I = 0x7f0903b4
 
-.field public static final test_radiobutton_app_button_tint:I = 0x7f0903b5
 
 .field public static final text:I = 0x7f0903b7
 

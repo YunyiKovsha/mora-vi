@@ -781,10 +781,6 @@
     <item type="id" name="tag_unhandled_key_listeners" />
     <item type="id" name="technology_center" />
     <item type="id" name="tempValue" />
-    <item type="id" name="test_checkbox_android_button_tint" />
-    <item type="id" name="test_checkbox_app_button_tint" />
-    <item type="id" name="test_radiobutton_android_button_tint" />
-    <item type="id" name="test_radiobutton_app_button_tint" />
     <item type="id" name="tex_title_layout" />
     <item type="id" name="text" />
     <item type="id" name="text1" />

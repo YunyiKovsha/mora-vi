@@ -408,9 +408,7 @@
 
 .field public static final switch_thumb_normal_material_light:I = 0x7f060191
 
-.field public static final test_mtrl_calendar_day:I = 0x7f060193
 
-.field public static final test_mtrl_calendar_day_selected:I = 0x7f060194
 
 .field public static final tooltip_background_dark:I = 0x7f060198
 

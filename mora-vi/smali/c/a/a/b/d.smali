@@ -364,9 +364,7 @@
 
 .field public static final material_input_text_to_prefix_suffix_padding:I = 0x7f070183
 
-.field public static final material_text_view_test_line_height:I = 0x7f070184
 
-.field public static final material_text_view_test_line_height_override:I = 0x7f070185
 
 .field public static final material_timepicker_dialog_buttons_margin_top:I = 0x7f070186
 
@@ -766,7 +764,6 @@
 
 .field public static final notification_top_pad_large_text:I = 0x7f070250
 
-.field public static final test_mtrl_calendar_day_cornerSize:I = 0x7f07049b
 
 .field public static final tooltip_corner_radius:I = 0x7f0704a4
 

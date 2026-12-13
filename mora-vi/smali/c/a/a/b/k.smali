@@ -588,17 +588,11 @@
 
 .field public static final ShapeAppearance_MaterialComponents_Tooltip:I = 0x7f100131
 
-.field public static final TestStyleWithLineHeight:I = 0x7f100147
 
-.field public static final TestStyleWithLineHeightAppearance:I = 0x7f100148
 
-.field public static final TestStyleWithThemeLineHeightAttribute:I = 0x7f100149
 
-.field public static final TestStyleWithoutLineHeight:I = 0x7f10014a
 
-.field public static final TestThemeWithLineHeight:I = 0x7f10014b
 
-.field public static final TestThemeWithLineHeightDisabled:I = 0x7f10014c
 
 .field public static final Test_ShapeAppearanceOverlay_MaterialComponents_MaterialCalendar_Day:I = 0x7f100142
 

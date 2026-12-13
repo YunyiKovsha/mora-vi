@@ -207,23 +207,14 @@
 
 .field public static final support_simple_spinner_dropdown_item:I = 0x7f0c00eb
 
-.field public static final test_action_chip:I = 0x7f0c00ee
 
-.field public static final test_chip_zero_corner_radius:I = 0x7f0c00ef
 
-.field public static final test_design_checkbox:I = 0x7f0c00f0
 
-.field public static final test_design_radiobutton:I = 0x7f0c00f1
 
-.field public static final test_reflow_chipgroup:I = 0x7f0c00f2
 
-.field public static final test_toolbar:I = 0x7f0c00f3
 
-.field public static final test_toolbar_custom_background:I = 0x7f0c00f4
 
-.field public static final test_toolbar_elevation:I = 0x7f0c00f5
 
-.field public static final test_toolbar_surface:I = 0x7f0c00f6
 
 .field public static final text_view_with_line_height_from_appearance:I = 0x7f0c00f7
 

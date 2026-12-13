@@ -1494,8 +1494,6 @@
     <public type="color" name="switch_thumb_normal_material_dark" id="0x7f060190" />
     <public type="color" name="switch_thumb_normal_material_light" id="0x7f060191" />
     <public type="color" name="tec_center_item_header_text" id="0x7f060192" />
-    <public type="color" name="test_mtrl_calendar_day" id="0x7f060193" />
-    <public type="color" name="test_mtrl_calendar_day_selected" id="0x7f060194" />
     <public type="color" name="third_login_color_gray" id="0x7f060195" />
     <public type="color" name="toast_bg" id="0x7f060196" />
     <public type="color" name="toast_text" id="0x7f060197" />
@@ -1724,8 +1722,6 @@
     <public type="dimen" name="material_helper_text_font_1_3_padding_horizontal" id="0x7f070181" />
     <public type="dimen" name="material_helper_text_font_1_3_padding_top" id="0x7f070182" />
     <public type="dimen" name="material_input_text_to_prefix_suffix_padding" id="0x7f070183" />
-    <public type="dimen" name="material_text_view_test_line_height" id="0x7f070184" />
-    <public type="dimen" name="material_text_view_test_line_height_override" id="0x7f070185" />
     <public type="dimen" name="material_timepicker_dialog_buttons_margin_top" id="0x7f070186" />
     <public type="dimen" name="mtrl_alert_dialog_background_inset_bottom" id="0x7f07018b" />
     <public type="dimen" name="mtrl_alert_dialog_background_inset_end" id="0x7f07018c" />
@@ -1927,7 +1923,6 @@
     <public type="dimen" name="notification_top_pad_large_text" id="0x7f070250" />
     <public type="dimen" name="nubia_disabled_alpha_light" id="0x7f070431" />
     <public type="dimen" name="splashscreen_icon_size" id="0x7f070493" />
-    <public type="dimen" name="test_mtrl_calendar_day_cornerSize" id="0x7f07049b" />
     <public type="dimen" name="tooltip_corner_radius" id="0x7f0704a4" />
     <public type="dimen" name="tooltip_horizontal_padding" id="0x7f0704a5" />
     <public type="dimen" name="tooltip_margin" id="0x7f0704a6" />
@@ -3159,7 +3154,6 @@
     <public type="drawable" name="svg_silder_settings" id="0x7f0801e4" />
     <public type="drawable" name="svg_skin_ic_moredetail" id="0x7f0801e5" />
     <public type="drawable" name="svg_slider_arcamera" id="0x7f0801e6" />
-    <public type="drawable" name="test_custom_background" id="0x7f0801e7" />
     <public type="drawable" name="text_button_background" id="0x7f0801e8" />
     <public type="drawable" name="toast_bg" id="0x7f0801e9" />
     <public type="drawable" name="tooltip_frame_dark" id="0x7f0801ea" />
@@ -4231,10 +4225,6 @@
     <public type="id" name="tag_unhandled_key_listeners" id="0x7f0903af" />
     <public type="id" name="technology_center" id="0x7f0903b0" />
     <public type="id" name="tempValue" id="0x7f0903b1" />
-    <public type="id" name="test_checkbox_android_button_tint" id="0x7f0903b2" />
-    <public type="id" name="test_checkbox_app_button_tint" id="0x7f0903b3" />
-    <public type="id" name="test_radiobutton_android_button_tint" id="0x7f0903b4" />
-    <public type="id" name="test_radiobutton_app_button_tint" id="0x7f0903b5" />
     <public type="id" name="tex_title_layout" id="0x7f0903b6" />
     <public type="id" name="text" id="0x7f0903b7" />
     <public type="id" name="text1" id="0x7f0903b8" />
@@ -4756,19 +4746,6 @@
     <public type="layout" name="support_simple_spinner_dropdown_item" id="0x7f0c00eb" />
     <public type="layout" name="technology_center_item" id="0x7f0c00ec" />
     <public type="layout" name="technology_center_item_en" id="0x7f0c00ed" />
-    <public type="layout" name="test_action_chip" id="0x7f0c00ee" />
-    <public type="layout" name="test_chip_zero_corner_radius" id="0x7f0c00ef" />
-    <public type="layout" name="test_design_checkbox" id="0x7f0c00f0" />
-    <public type="layout" name="test_design_radiobutton" id="0x7f0c00f1" />
-    <public type="layout" name="test_reflow_chipgroup" id="0x7f0c00f2" />
-    <public type="layout" name="test_toolbar" id="0x7f0c00f3" />
-    <public type="layout" name="test_toolbar_custom_background" id="0x7f0c00f4" />
-    <public type="layout" name="test_toolbar_elevation" id="0x7f0c00f5" />
-    <public type="layout" name="test_toolbar_surface" id="0x7f0c00f6" />
-    <public type="layout" name="text_view_with_line_height_from_appearance" id="0x7f0c00f7" />
-    <public type="layout" name="text_view_with_line_height_from_layout" id="0x7f0c00f8" />
-    <public type="layout" name="text_view_with_line_height_from_style" id="0x7f0c00f9" />
-    <public type="layout" name="text_view_with_theme_line_height" id="0x7f0c00fa" />
     <public type="layout" name="text_view_without_line_height" id="0x7f0c00fb" />
     <public type="layout" name="user_achievement_title" id="0x7f0c00fc" />
     <public type="layout" name="video_editor_bottom" id="0x7f0c00fd" />
@@ -6162,17 +6139,6 @@
     <public type="style" name="ShapeAppearanceOverlay.TopLeftCut" id="0x7f10013f" />
     <public type="style" name="ShapeAppearanceOverlay.TopRightDifferentCornerSize" id="0x7f100140" />
     <public type="style" name="Switch" id="0x7f100141" />
-    <public type="style" name="Test.ShapeAppearanceOverlay.MaterialComponents.MaterialCalendar.Day" id="0x7f100142" />
-    <public type="style" name="Test.Theme.MaterialComponents.MaterialCalendar" id="0x7f100143" />
-    <public type="style" name="Test.Widget.MaterialComponents.MaterialCalendar" id="0x7f100144" />
-    <public type="style" name="Test.Widget.MaterialComponents.MaterialCalendar.Day" id="0x7f100145" />
-    <public type="style" name="Test.Widget.MaterialComponents.MaterialCalendar.Day.Selected" id="0x7f100146" />
-    <public type="style" name="TestStyleWithLineHeight" id="0x7f100147" />
-    <public type="style" name="TestStyleWithLineHeightAppearance" id="0x7f100148" />
-    <public type="style" name="TestStyleWithThemeLineHeightAttribute" id="0x7f100149" />
-    <public type="style" name="TestStyleWithoutLineHeight" id="0x7f10014a" />
-    <public type="style" name="TestThemeWithLineHeight" id="0x7f10014b" />
-    <public type="style" name="TestThemeWithLineHeightDisabled" id="0x7f10014c" />
     <public type="style" name="TextAppearance.AppCompat" id="0x7f10014d" />
     <public type="style" name="TextAppearance.AppCompat.Body1" id="0x7f10014e" />
     <public type="style" name="TextAppearance.AppCompat.Body2" id="0x7f10014f" />

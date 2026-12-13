@@ -304,7 +304,6 @@
                 <action android:name="intent.action.redmagickyi.alarm"/>
             </intent-filter>
         </activity>
-        <activity android:name="androidx.core.splashscreen.test.SplashScreenAppCompatTestActivity"/>
         <activity android:configChanges="density|fontScale|keyboard|keyboardHidden|layoutDirection|locale|mcc|mnc|navigation|orientation|screenLayout|screenSize|smallestScreenSize|touchscreen|uiMode" android:hardwareAccelerated="false" android:launchMode="singleTask" android:name="com.unity3d.player.UnityPlayerActivity" android:resizeableActivity="false" android:screenOrientation="sensorLandscape" android:theme="@style/UnityThemeSelector">
             <meta-data android:name="unityplayer.UnityActivity" android:value="true"/>
         </activity>

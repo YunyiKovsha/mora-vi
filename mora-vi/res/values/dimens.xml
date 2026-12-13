@@ -180,8 +180,6 @@
     <dimen name="material_helper_text_font_1_3_padding_horizontal">12.0dip</dimen>
     <dimen name="material_helper_text_font_1_3_padding_top">8.0dip</dimen>
     <dimen name="material_input_text_to_prefix_suffix_padding">2.0dip</dimen>
-    <dimen name="material_text_view_test_line_height">200.0px</dimen>
-    <dimen name="material_text_view_test_line_height_override">100.0px</dimen>
     <dimen name="material_timepicker_dialog_buttons_margin_top">24.0dip</dimen>
     <dimen name="mtrl_alert_dialog_background_inset_bottom">80.0dip</dimen>
     <dimen name="mtrl_alert_dialog_background_inset_end">24.0dip</dimen>
@@ -383,7 +381,6 @@
     <dimen name="notification_top_pad_large_text">5.0dip</dimen>
     <item type="dimen" name="nubia_disabled_alpha_light">0.3</item>
     <dimen name="splashscreen_icon_size">160.0dip</dimen>
-    <dimen name="test_mtrl_calendar_day_cornerSize">52.0dip</dimen>
     <dimen name="tooltip_corner_radius">2.0dip</dimen>
     <dimen name="tooltip_horizontal_padding">16.0dip</dimen>
     <dimen name="tooltip_margin">8.0dip</dimen>

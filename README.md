@@ -29,6 +29,9 @@ The `mora-vi` directory contains the decompiled Apktool source used by this fork
 The Vietnamese resources are complete, and the project can be rebuilt with
 Apktool 2.10.0:
 
+The bundled videos and voice clips are compressed to keep the APK smaller
+without changing their runtime paths or supported formats.
+
 ```sh
 java -jar apktool.jar b mora-vi -o mora-vi.apk
 ```

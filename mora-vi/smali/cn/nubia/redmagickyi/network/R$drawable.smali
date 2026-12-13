@@ -295,7 +295,6 @@
 
 .field public static final notify_panel_notification_icon_bg:I = 0x7f080106
 
-.field public static final test_custom_background:I = 0x7f0801e7
 
 .field public static final tooltip_frame_dark:I = 0x7f0801ea
 
