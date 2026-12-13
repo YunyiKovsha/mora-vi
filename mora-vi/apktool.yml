@@ -7,7 +7,7 @@ usesFramework:
   tag: null
 sdkInfo:
   minSdkVersion: 29
-  targetSdkVersion: 29
+  targetSdkVersion: 36
 packageInfo:
   forcedPackageId: 127
   renameManifestPackage: null
