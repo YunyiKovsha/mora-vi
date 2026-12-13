@@ -43,3 +43,18 @@ java -jar apktool.jar b mora-vi -o mora-vi.apk
   required.
 - Alarm scheduling now opens the exact-alarm permission settings for the
   current app when Android requires that permission.
+
+# Changelog
+
+## 2026-12-13
+
+- Added a direct `ACTION_POWER_CONNECTED` charging trigger.
+- Fixed the Energy Replenishment toggle by persisting it in app-private
+  storage.
+- Added a foreground-service launch path for Android 16 charging activity
+  restrictions.
+- Added live-wallpaper reload signaling so the homescreen matches the
+  wallpaper selected in the app.
+- Added Android 16 / SDK 36 support and 16 KB native-library alignment.
+- Recompressed runtime video and voice assets and removed test-only resources
+  to reduce APK size.

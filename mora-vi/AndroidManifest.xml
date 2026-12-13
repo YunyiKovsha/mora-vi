@@ -125,6 +125,7 @@
             <meta-data android:name="android.service.wallpaper" android:resource="@xml/wallpaper"/>
             <meta-data android:name="process.name" android:value="cn.nubia.redmagickyi.wallpaper"/>
         </service>
+        <receiver android:enabled="true" android:exported="false" android:name="cn.nubia.redmagickyi.wallpaper.LiveWallpaperReloadReceiver" android:process="cn.nubia.redmagickyi.wallpaper"/>
         <activity android:configChanges="density|fontScale|keyboard|keyboardHidden|layoutDirection|locale|mcc|mnc|navigation|orientation|screenLayout|screenSize|smallestScreenSize|touchscreen|uiMode" android:excludeFromRecents="true" android:exported="true" android:launchMode="singleTop" android:name="cn.nubia.redmagickyi.mainpage.wallpaperhub.inspired.activity.WallPaperUnityActivity" android:process=":wallpaper" android:screenOrientation="portrait" android:taskAffinity="cn.nubia.redmagickyi.wallpaper" android:theme="@style/WallPaperLandscapeActivityTheme">
             <intent-filter>
                 <action android:name="intent.action.redmagickyi.wallpaper"/>

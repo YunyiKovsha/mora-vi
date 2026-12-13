@@ -21,6 +21,8 @@
 # static fields
 .field public static y:Lcn/nubia/redmagickyi/wallpaper/hub/inspired/service/WallPaperUnityService$e;
 
+.field public static z:Lcn/nubia/redmagickyi/wallpaper/hub/inspired/service/WallPaperUnityService;
+
 
 # instance fields
 .field private b:Lcom/unity3d/player/UnityPlayer;
@@ -2127,6 +2129,8 @@
 
     invoke-super {p0}, Landroid/service/wallpaper/WallpaperService;->onCreate()V
 
+    sput-object p0, Lcn/nubia/redmagickyi/wallpaper/hub/inspired/service/WallPaperUnityService;->z:Lcn/nubia/redmagickyi/wallpaper/hub/inspired/service/WallPaperUnityService;
+
     invoke-static {v0}, Lb/a/e/i/d/b/f/c/a;->a(Ljava/lang/Class;)Lb/a/e/i/d/b/f/c/b/a;
 
     move-result-object v1
@@ -2212,6 +2216,27 @@
     return-void
 .end method
 
+.method public static reloadLiveWallpaper()V
+    .locals 2
+
+    sget-object v0, Lcn/nubia/redmagickyi/wallpaper/hub/inspired/service/WallPaperUnityService;->z:Lcn/nubia/redmagickyi/wallpaper/hub/inspired/service/WallPaperUnityService;
+
+    if-nez v0, :cond_0
+
+    return-void
+
+    :cond_0
+    const-class v1, Lb/a/e/i/d/b/f/c/b/c;
+
+    invoke-static {v1}, Lb/a/e/i/d/b/f/c/a;->a(Ljava/lang/Class;)Lb/a/e/i/d/b/f/c/b/a;
+
+    move-result-object v1
+
+    invoke-virtual {v1, v0}, Lb/a/e/i/d/b/f/c/b/a;->f(Landroid/content/Context;)V
+
+    return-void
+.end method
+
 .method public onCreateEngine()Landroid/service/wallpaper/WallpaperService$Engine;
     .locals 0
 
@@ -2224,6 +2249,10 @@
 
 .method public onDestroy()V
     .locals 2
+
+    const/4 v0, 0x0
+
+    sput-object v0, Lcn/nubia/redmagickyi/wallpaper/hub/inspired/service/WallPaperUnityService;->z:Lcn/nubia/redmagickyi/wallpaper/hub/inspired/service/WallPaperUnityService;
 
     const-string v0, "onDestroy()!!!"
 

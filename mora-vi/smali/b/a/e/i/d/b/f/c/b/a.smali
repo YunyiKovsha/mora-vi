@@ -516,6 +516,22 @@
     :goto_0
     invoke-virtual {p0}, Lb/a/e/i/d/b/f/c/b/a;->d()V
 
+    new-instance v0, Landroid/content/Intent;
+
+    const-string v1, "cn.nubia.redmagickyi.action.RELOAD_LIVE_WALLPAPER"
+
+    invoke-direct {v0, v1}, Landroid/content/Intent;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {p1}, Landroid/app/Activity;->getPackageName()Ljava/lang/String;
+
+    move-result-object v1
+
+    const-string v2, "cn.nubia.redmagickyi.wallpaper.LiveWallpaperReloadReceiver"
+
+    invoke-virtual {v0, v1, v2}, Landroid/content/Intent;->setClassName(Ljava/lang/String;Ljava/lang/String;)Landroid/content/Intent;
+
+    invoke-virtual {p1, v0}, Landroid/app/Activity;->sendBroadcast(Landroid/content/Intent;)V
+
     if-eqz p2, :cond_3
 
     const/4 v0, -0x1
