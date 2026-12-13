@@ -7,6 +7,10 @@ You can download the <code>.apk</code> file from [releases](https://github.com/Y
 
 # Information
 
+This repository is [F4NT45Y](https://github.com/F4NT45Y)'s fork of
+[YunyiKovsha/mora-vi](https://github.com/YunyiKovsha/mora-vi), with respect
+to the upstream project and its contributors.
+
 This project is a fork of [Nubia Red Magic Ported Apps RM9P](https://github.com/N3kowarrior/Nubia-Red-Magick-Ported-Apps-RM9P), originally created by [N3kowarrior](https://github.com/N3kowarrior). I am not affiliated with the original author, and any modifications in this version are my own.
 
 > [!WARNING]
