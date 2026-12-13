@@ -32,17 +32,28 @@
     return-void
 
     :cond_0
+    const-string v0, "magic_power_charge"
+
+    const/4 v1, 0x0
+
+    invoke-static {p1, v0, v1}, Lcn/nubia/redmagickyi/util/a0;->b(Landroid/content/Context;Ljava/lang/String;I)I
+
+    move-result v0
+
+    const/4 v1, 0x1
+
+    if-eq v0, v1, :cond_1
+
+    return-void
+
+    :cond_1
     new-instance v0, Landroid/content/Intent;
 
-    const-class v1, Lcn/nubia/redmagickyi/redmagicapp/PowerChargeActivity;
+    const-class v1, Lcn/nubia/redmagickyi/redmagicapp/PowerChargeLaunchService;
 
     invoke-direct {v0, p1, v1}, Landroid/content/Intent;-><init>(Landroid/content/Context;Ljava/lang/Class;)V
 
-    const/high16 v1, 0x10000000
-
-    invoke-virtual {v0, v1}, Landroid/content/Intent;->addFlags(I)Landroid/content/Intent;
-
-    invoke-virtual {p1, v0}, Landroid/content/Context;->startActivity(Landroid/content/Intent;)V
+    invoke-virtual {p1, v0}, Landroid/content/Context;->startForegroundService(Landroid/content/Intent;)Landroid/content/ComponentName;
 
     return-void
 .end method

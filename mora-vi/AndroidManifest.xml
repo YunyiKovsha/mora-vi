@@ -26,6 +26,7 @@
     <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES"/>
     <uses-permission android:name="android.permission.REQUEST_DELETE_PACKAGES"/>
     <uses-permission android:name="android.permission.FOREGROUND_SERVICE"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_SPECIAL_USE"/>
     <uses-permission android:name="cn.nubia.permission.BIND_DATA_COLLECTION"/>
     <uses-permission android:name="android.permission.READ_WALLPAPER_INTERNAL"/>
     <uses-permission android:name="android.permission.SET_WALLPAPER"/>
@@ -89,6 +90,9 @@
                 <action android:name="android.intent.action.ACTION_POWER_CONNECTED"/>
             </intent-filter>
         </receiver>
+        <service android:directBootAware="true" android:enabled="true" android:exported="false" android:foregroundServiceType="specialUse" android:name="cn.nubia.redmagickyi.redmagicapp.PowerChargeLaunchService" android:process=":powercharge">
+            <property android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE" android:value="Launch the Mora charging activity when a charger is connected"/>
+        </service>
         <activity android:configChanges="density|fontScale|keyboard|keyboardHidden|layoutDirection|locale|mcc|mnc|navigation|orientation|screenLayout|screenSize|smallestScreenSize|touchscreen|uiMode" android:directBootAware="true" android:excludeFromRecents="true" android:exported="true" android:launchMode="singleInstance" android:name="cn.nubia.redmagickyi.redmagicapp.AlarmClockActivity" android:process=":alarmclock" android:screenOrientation="portrait" android:showOnLockScreen="true" android:showWhenLocked="true" android:taskAffinity="cn.nubia.redmagickyi.alarmclock" android:theme="@style/LockedScreenLandscapeActivityTheme">
             <intent-filter>
                 <action android:name="intent.action.redmagickyi.clock"/>
