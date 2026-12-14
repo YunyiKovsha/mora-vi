@@ -3,7 +3,7 @@ name: Build and publish Mora release
 on:
   push:
     tags:
-      - mora-vi
+      - "mora-*"
   workflow_dispatch:
     inputs:
       ref:
