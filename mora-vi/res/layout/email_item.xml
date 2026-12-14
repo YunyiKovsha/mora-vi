@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_gravity="center_horizontal" android:id="@id/item_layout" android:background="@drawable/email_item_bg" android:layout_width="fill_parent" android:layout_height="@dimen/ns_68_dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/img_mail_icon" android:layout_width="@dimen/ns_60_dp" android:layout_height="@dimen/ns_60_dp" android:layout_centerVertical="true" android:layout_marginStart="@dimen/ns_12_dp" />
+    <TextView android:textSize="@dimen/ns_16_dp" android:textColor="@color/purple_D94E3DA5" android:ellipsize="end" android:gravity="center_vertical" android:id="@id/tv_mail_title" android:layout_width="wrap_content" android:layout_height="@dimen/ns_45_dp" android:maxLines="2" android:layout_centerVertical="true" android:layout_marginStart="@dimen/ns_8_dp" android:layout_toStartOf="@id/tv_mail_date" android:layout_toEndOf="@id/img_mail_icon" />
+    <TextView android:textSize="@dimen/ns_12_dp" android:textColor="@color/black_422D145A" android:gravity="end" android:id="@id/tv_mail_date" android:layout_width="@dimen/ns_60_dp" android:layout_height="@dimen/ns_16_dp" android:layout_centerVertical="true" android:layout_marginEnd="@dimen/ns_8_dp" android:layout_alignParentEnd="true" />
+</RelativeLayout>

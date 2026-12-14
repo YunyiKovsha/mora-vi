@@ -1,0 +1,96 @@
+.class Lcn/nubia/redmagickyi/ar/ui/RedMagicLiveQuickActivity$b;
+.super Ljava/lang/Object;
+.source ""
+
+# interfaces
+.implements Lb/a/e/e/d/e$b;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lcn/nubia/redmagickyi/ar/ui/RedMagicLiveQuickActivity;->L()V
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x0
+    name = null
+.end annotation
+
+
+# instance fields
+.field final synthetic a:Lcn/nubia/redmagickyi/ar/ui/RedMagicLiveQuickActivity;
+
+
+# direct methods
+.method constructor <init>(Lcn/nubia/redmagickyi/ar/ui/RedMagicLiveQuickActivity;)V
+    .locals 0
+
+    iput-object p1, p0, Lcn/nubia/redmagickyi/ar/ui/RedMagicLiveQuickActivity$b;->a:Lcn/nubia/redmagickyi/ar/ui/RedMagicLiveQuickActivity;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public a()V
+    .locals 5
+
+    iget-object v0, p0, Lcn/nubia/redmagickyi/ar/ui/RedMagicLiveQuickActivity$b;->a:Lcn/nubia/redmagickyi/ar/ui/RedMagicLiveQuickActivity;
+
+    invoke-static {v0}, Lcn/nubia/redmagickyi/ar/ui/RedMagicLiveQuickActivity;->a(Lcn/nubia/redmagickyi/ar/ui/RedMagicLiveQuickActivity;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_0
+
+    return-void
+
+    :cond_0
+    iget-object v0, p0, Lcn/nubia/redmagickyi/ar/ui/RedMagicLiveQuickActivity$b;->a:Lcn/nubia/redmagickyi/ar/ui/RedMagicLiveQuickActivity;
+
+    const/4 v1, 0x1
+
+    invoke-static {v0, v1}, Lcn/nubia/redmagickyi/ar/ui/RedMagicLiveQuickActivity;->a(Lcn/nubia/redmagickyi/ar/ui/RedMagicLiveQuickActivity;Z)Z
+
+    invoke-static {}, Lb/a/e/g/a/b/a;->b()Lb/a/e/g/a/b/a;
+
+    move-result-object v0
+
+    iget-object v1, p0, Lcn/nubia/redmagickyi/ar/ui/RedMagicLiveQuickActivity$b;->a:Lcn/nubia/redmagickyi/ar/ui/RedMagicLiveQuickActivity;
+
+    invoke-virtual {v1}, Landroid/app/Activity;->getPackageName()Ljava/lang/String;
+
+    move-result-object v1
+
+    const-string v2, "mora_live"
+
+    const-string v3, "mora_live_pc"
+
+    const-string v4, "yes"
+
+    invoke-virtual {v0, v1, v2, v3, v4}, Lb/a/e/g/a/b/a;->a(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+
+    new-instance v0, Landroid/content/Intent;
+
+    iget-object v1, p0, Lcn/nubia/redmagickyi/ar/ui/RedMagicLiveQuickActivity$b;->a:Lcn/nubia/redmagickyi/ar/ui/RedMagicLiveQuickActivity;
+
+    const-class v2, Lcn/nubia/redmagickyi/pose/pc/PoseActivity;
+
+    invoke-direct {v0, v1, v2}, Landroid/content/Intent;-><init>(Landroid/content/Context;Ljava/lang/Class;)V
+
+    const-string v1, "intent.action.redmagickyi.pose"
+
+    invoke-virtual {v0, v1}, Landroid/content/Intent;->setAction(Ljava/lang/String;)Landroid/content/Intent;
+
+    iget-object v1, p0, Lcn/nubia/redmagickyi/ar/ui/RedMagicLiveQuickActivity$b;->a:Lcn/nubia/redmagickyi/ar/ui/RedMagicLiveQuickActivity;
+
+    invoke-virtual {v1, v0}, Landroid/app/Activity;->startActivity(Landroid/content/Intent;)V
+
+    iget-object p0, p0, Lcn/nubia/redmagickyi/ar/ui/RedMagicLiveQuickActivity$b;->a:Lcn/nubia/redmagickyi/ar/ui/RedMagicLiveQuickActivity;
+
+    invoke-virtual {p0}, Lcn/nubia/redmagickyi/redmagicapp/j;->finish()V
+
+    return-void
+.end method

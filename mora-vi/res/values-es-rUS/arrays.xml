@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="alarm_days_of_week_fullname">
+        <item>Domingo</item>
+        <item>Lunes</item>
+        <item>Martes</item>
+        <item>Miércoles</item>
+        <item>Jueves</item>
+        <item>Viernes</item>
+        <item>Sábado</item>
+    </string-array>
+    <string-array name="alarm_month_array">
+        <item>Enero</item>
+        <item>Febrero</item>
+        <item>Marzo</item>
+        <item>Abril</item>
+        <item>Mayo</item>
+        <item>Junio</item>
+        <item>Julio</item>
+        <item>Agosto</item>
+        <item>Septiembre</item>
+        <item>Octubre</item>
+        <item>Noviembre</item>
+        <item>Diciembre</item>
+    </string-array>
+    <string-array name="alarm_type">
+        <item>Fecha</item>
+        <item>Levantarse</item>
+        <item>Comida</item>
+        <item>Descanso al mediodía</item>
+        <item>Alarma</item>
+        <item>Suspender</item>
+        <item>Exercise</item>
+        <item>Estudio</item>
+        <item>Beber agua</item>
+    </string-array>
+    <string-array name="alarm_weeks">
+        <item>Dom</item>
+        <item>Lun</item>
+        <item>MAR</item>
+        <item>Mié.</item>
+        <item>Jue</item>
+        <item>Vie</item>
+        <item>Sab</item>
+    </string-array>
+    <string-array name="model_info_key">
+        <item>Cumpleaños</item>
+        <item>Altura</item>
+        <item>Peso</item>
+        <item>Edad</item>
+        <item>Grupo sanguíneo</item>
+    </string-array>
+    <string-array name="model_info_value">
+        <item>28 de julio de 2120</item>
+        <item>163cm</item>
+        <item>45kg</item>
+        <item>@string/care_user_type_secret</item>
+        <item>Ω</item>
+    </string-array>
+    <string-array name="model_story_describe">
+        <item>Hacia fines del siglo XXI, la población de la Tierra tuvo un crecimiento explosivo hasta alcanzar los 15 mil millones, lo que casi agotó los recursos de la Tierra y dejó el medioambiente al borde del colapso. Para sobrevivir, las personas siguen buscando nuevos planetas en los que podrían vivir hasta que descubren el planeta \"α-5#\".</item>
+        <item>La nueva fuente de energía roja en el planeta \\α-5#\\ se denomina \"Energía Karma\". Esta fuente de energía era rica en energía. Las personas comenzaron el Plan de migración global, \"Niravana\", que se completó a principios del siglo XXII.</item>
+        <item>Después de migrar al planeta \"α-5#\", las personas comenzaron a llamarse \"neohumanos\". Formaron \"la Nueva Alianza de Desarrollo Cósmico\" y construyeron la nueva tierra natal. Mientras tanto, el desarrollo de la nueva fuente de energía comenzó rápidamente. Pero las cosas nuevas siempre conllevan peligros desconocidos...</item>
+        <item>El desarrollo de la nueva fuente de energía no fue fluido en las primeras etapas. A menudo ocurrían explosiones, que resultaban en muchas víctimas. Algunas de las personas lesionadas se vieron afectadas por la radiación energética, lo que fortaleció sus funciones corporales varias veces. Sin embargo, su conciencia quedó irreversiblemente afectada y se volvieron extremadamente maníacos y difíciles de controlar.</item>
+        <item>Esto atrajo la atención de los antiguerrilleros, quienes comenzaron a experimentar con estas personas enloquecidas con la intención de utilizar el poder del \"Karma\" para transformar los genes humanos y así crear una coalición de guerreros frenéticos con el objetivo de derrocar la Nueva Alianza de Desarrollo Cósmico.</item>
+        <item>No pasó mucho tiempo antes de que la Nueva Alianza de Desarrollo Cósmico notara el estudio. Rápidamente suprimió a los delincuentes que realizaban experimentos humanos y terminó este peligroso experimento antes de que se saliera de control.</item>
+        <item>La Nueva Alianza de Desarrollo Cósmico se dio cuenta de que la energía Karma podría causar cambios extremos en el cuerpo humano después de este incidente con la experimentación humana y estableció el \"Instituto de Investigación de Dittrin\", que se dedica a estudiar la energía Karma, para que las personas puedan usar y liberar la energía de manera segura.</item>
+    </string-array>
+    <string-array name="model_story_describe_temp">
+        <item>La forma básica de la energía Karma es como una llama altamente concentrada, que no puede usarse directamente. Necesita la ayuda de una tecnología de control de temperatura para ser liberada de manera segura. Bajo el liderazgo de Dittrin, surgió la tecnología de enfriamiento de los neohumanos.</item>
+        <item>La tecnología de refrigeración basada en hielo y viento es la más avanzada, y los materiales de refrigeración correspondientes también son los más sofisticados. Esta tecnología de control de energía basada en la refrigeración se aplica en varios campos, como fuente de alimentación, en atención médica, armamento, etc.</item>
+        <item>La explotación de la energía Karma ha atraído la atención de civilizaciones extraterrestres no identificadas. A partir de 2130, comenzaron a contactar secretamente el planeta \"α-5#\" y rápidamente descubrieron su superenergía. En 2132, lanzaron una serie de guerras de saqueo de recursos.</item>
+        <item>La Nueva Alianza de Desarrollo Cósmico decidió contraatacar y designó a Orión como comandante para capacitar y entrenar un Ejército de Red Magic. Entre ellos, el \"Escuadrón de Deuterium Vanguard\" era el de primera clase, bajo las órdenes directas de Orion.</item>
+        <item>El brote de la guerra hizo que el planeta \"α-5#\" ya no fuera un lugar pacífico. Al mismo tiempo, la añoranza de los neohumanos por la Tierra se fue profundizando. Esperaban introducir el Karma a su tierra natal para darle nueva vida a la Tierra. La Nueva Alianza de Desarrollo Cósmico planeó enviar un equipo de guerreros a la Tierra para llevar a cabo el \"Plan Samsara\". La hija de Orion, Mora, estaba entre ellos.</item>
+        <item>En el apogeo de las guerras, su padre envió a Mora de vuelta a la Tierra del siglo XXI usando el dispositivo de viaje temporal recientemente desarrollado. Orion esperaba que Mora pudiera usar la tecnología de 100 años en el futuro para salvar la Tierra en ese momento y evitar que caiga en un futuro agotamiento de recursos. De esta manera, no habría necesidad de ir al planeta \"α-5#\" para sobrevivir, y no habría ninguna vivencia de guerras de saqueo de recursos.</item>
+        <item>Durante el viaje temporal, el equipo se encontró con una distorsión espacio-tiempo. Solo Mora logró llegar a la Tierra. Sin embargo, sus recuerdos estaban dañados y olvidó muchas cosas, incluyendo cómo usar varios dispositivos y a su padre. Pero no olvidó su misión del \"Plan Samsara\".</item>
+        <item>Después de contactar y explicar su propósito a la humanidad del siglo XXI, Mora utilizó los dispositivos futuros que traía consigo para llevar la tecnología humana a un nivel sin precedentes. Aunque no tenían energía Karma, con la ayuda de Mora, los humanos mejoraron gradualmente su eficiencia en el uso de los recursos energéticos de la Tierra e hicieron que su uso de la energía fuera más limpio y económico.</item>
+        <item>Como resultado, las fuerzas malvadas en la Tierra que esperaban monopolizar los recursos energéticos comenzaron a despertar rumores sobre Mora. Aunque Mora tenía habilidades tecnológicas y físicas muy superiores a las de los seres humanos, no tenía idea de sus propios orígenes y crianza, excepto por su misión. Esto aumentó la sospecha de algunas personas acerca de esta misteriosa niña; incluso, había rumores de que era un arma humanoide enviada por una civilización extraterrestre para destruir la civilización humana.</item>
+        <item>A pesar de estos rumores, la niña permaneció inquebrantable, creyendo firmemente en la rectitud de su misión. Con la ayuda de algunos aliados, se unió a la Red Magic Academy y se convirtió en asesora especial en temas energéticos. Mora también estableció un grupo de acción especial, llamado el \"Sindicato de Red Magic\", donde se desempeñó como líder. A sus miembros se les llamaba oficiales ejecutivos, para ayudar a resolver problemas de energía en todo el mundo.</item>
+        <item>Con el tiempo, las excelentes habilidades de desempeño y liderazgo de Mora le valieron el respeto y el apoyo de muchos estudiantes. El Sindicato Red Magic se convirtió en un equipo eficiente y bien coordinado, resolviendo problemas energéticos alrededor del mundo y promoviendo el desarrollo de la energía limpia.</item>
+        <item>Sin embargo, a medida que el Sindicato Red Magic ganó relevancia y su influencia se expandió, la resistencia de las fuerzas del mal también se incrementó. Aquellos que alguna vez habían monopolizado los recursos energéticos sintieron que su dominio estaba siendo amenazado, y lanzaron ataques maliciosos y obstáculos contra Mora y el Sindicato Red Magic. La mente maestra detrás de las fuerzas oscuras intentó manipular la opinión pública, manchar la imagen del Sindicato Red Magic e incluso asesinar a Mora para dar fin a su misión.</item>
+        <item>En esta situación, los miembros del Sindicato Red Magic no tenían miedo de los desafíos, y usaron su sabiduría y valentía para resistir las conspiraciones de las fuerzas oscuras. Mora logró vencer las dificultades una y otra vez, gracias a su extraordinaria tecnología y determinación. No solo logró avances continuos en tecnología energética, sino que también abogó activamente por un cambio en la conciencia pública, generando conciencia acerca de la importancia de la energía limpia y promoviendo el concepto de desarrollo sostenible.</item>
+        <item>Con el paso del tiempo, la reputación del Sindicato Red Magic continuó aumentando, convirtiéndose en una fuerza importante en la resolución de la crisis energética mundial. A través de los avances tecnológicos y los esfuerzos humanos, el suministro de energía de la Tierra se diversificó gradualmente y la humanidad comenzó a dar pasos hacia un futuro sostenible.</item>
+        <item>En la larga lucha contra las fuerzas oscuras, el Sindicato Red Magic gradualmente descubrió el verdadero propósito de las fuerzas del mal. Resultó que no solo perseguían sus intereses y el poder, sino que tenían un plan más amplio: estaban tratando de controlar el futuro de todo el planeta manipulando la energía Karma y de sumir nuevamente a la humanidad en un estado de agotamiento de recursos y colapso ambiental.</item>
+    </string-array>
+    <string-array name="model_story_title">
+        <item>Descubra el planeta α-5#</item>
+        <item>El comienzo de una nueva era</item>
+        <item>El nacimiento de los neohumanos</item>
+        <item>El costo de la energía Karma</item>
+        <item>Experimentos ilegales</item>
+        <item>Cruzada contra los quebrantadores de la ley</item>
+        <item>Reservar el día</item>
+        <item>Tecnología de enfriamiento</item>
+        <item>Popularización de la tecnología</item>
+        <item>Guerras interestelares</item>
+        <item>Escuadrón Vanguard de Deuterio</item>
+        <item>Plan Samsara</item>
+        <item>Viajar de regreso a la Tierra a principios del siglo XXI</item>
+        <item>El costo de viajar a través del tiempo</item>
+        <item>Ayudar a la humanidad en el siglo XXI</item>
+        <item>El pasado misterioso de la niña</item>
+        <item>Attic Faith</item>
+        <item>Sindicato Red Magic</item>
+        <item>Asesinato</item>
+        <item>Enfrentar el desafío</item>
+        <item>Nueva era energética</item>
+        <item>Propósito malvado</item>
+    </string-array>
+    <string-array name="tec_center_footer">
+        <item>Mientras carga su dispositivo, deje que Mora ingrese al compartimiento de Reabastecimiento de energía para reabastecerse. Aún puede ver cómo se ve adentro.</item>
+        <item>Una vez habilitado, configure el reloj despertador entre las 4:00 y las 10:00 a. m. y Mora lo despertará.</item>
+        <item>Cuando el nivel de batería de su dispositivo caiga por debajo de un valor determinado, Mora le alertará de inmediato para evitar cortes de energía repentinos.</item>
+        <item>¡Mora aparecerá en tu escritorio y podrás interactuar con ella de manera más cercana en cualquier momento! (Toque la imagen para ingresar la configuración del escritorio)</item>
+        <item>@string/pet_descr</item>
+        <item>¡Deje que Mora le recuerde cada momento importante!</item>
+    </string-array>
+    <string-array name="tec_center_header">
+        <item>Reabastecimiento de energía</item>
+        <item>Despertar de Mora</item>
+        <item>Alerta de batería baja</item>
+        <item>Mora interactiva en la pantalla de inicio</item>
+        <item>@string/pet_title</item>
+        <item>@string/alarm_redmagickyi</item>
+    </string-array>
+</resources>

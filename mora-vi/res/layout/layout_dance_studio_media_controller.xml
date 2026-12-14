@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<cn.nubia.redmagickyi.mainpage.dancestudio.ui.controller.MediaController android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/layout_cover" android:background="@android:color/black" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <ImageView android:layout_gravity="center" android:id="@id/iv_cover" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    </FrameLayout>
+    <cn.nubia.redmagickyi.view.LoadingView android:layout_gravity="center" android:id="@id/layout_loading" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" app:text="@string/mail_loading_content" />
+    <ImageView android:layout_gravity="center" android:id="@id/iv_pause_center" android:background="@drawable/dance_studio_media_controller_center_pause_icon_selector" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <LinearLayout android:layout_gravity="end|bottom|center" android:orientation="vertical" android:id="@id/layout_functions" android:background="@drawable/dance_studio_function_bg" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/dance_studio_functions_margin_bottom_landscape" android:layout_marginEnd="@dimen/ns_28_dp">
+        <ImageView android:id="@id/iv_function_wallpaper" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/ns_1_dp" android:src="@drawable/svg_ic_mojizhuye_setwallpaper" />
+        <ImageView android:id="@id/iv_function_rotate" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/ns_1_dp" android:layout_marginBottom="@dimen/ns_1_dp" android:src="@drawable/svg_ic_mojizhuye_rotatescreen" />
+        <ImageView android:id="@id/iv_function_list" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/ns_1_dp" android:src="@drawable/svg_ic_mojizhuye_morevideo" />
+    </LinearLayout>
+    <LinearLayout android:layout_gravity="bottom" android:orientation="vertical" android:id="@id/layout_controller" android:background="@drawable/dance_studio_gradient_video_bottom" android:paddingBottom="@dimen/dance_studio_media_controller_padding_bottom" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingStart="@dimen/dance_studio_media_controller_padding_left" android:paddingEnd="@dimen/dance_studio_media_controller_padding_right">
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:clickable="true" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <ImageView android:id="@id/iv_pause" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/dance_studio_media_controller_play_icon" />
+            <TextView android:textSize="@dimen/dance_studio_media_controller_time_text" android:textColor="@android:color/white" android:id="@id/tv_time_current" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/dance_studio_media_controller_time_default" android:layout_marginStart="@dimen/dance_studio_media_controller_timecurrent_margin_left" />
+            <SeekBar android:id="@id/sb_progress" android:layout_width="@dimen/ns_0_dp" android:layout_height="@dimen/settings_volume_item_seekbar_height" android:maxHeight="@dimen/dance_studio_media_controller_seekbar_height" android:max="100" android:progressDrawable="@drawable/seekbar_dance_studio_media_controller_zoom_bg" android:thumb="@drawable/seekbar_model_operate_zoom_thumb" android:layout_weight="1.0" android:splitTrack="false" />
+            <TextView android:textSize="@dimen/dance_studio_media_controller_time_text" android:textColor="@android:color/white" android:id="@id/tv_time_end" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/dance_studio_media_controller_time_default" />
+        </LinearLayout>
+        <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <LinearLayout android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <TextView android:textSize="@dimen/dance_studio_media_controller_title_text" android:textStyle="bold" android:textColor="@android:color/white" android:id="@id/tv_title" android:layout_width="@dimen/ns_0_dp" android:layout_height="wrap_content" android:layout_weight="1.0" />
+                <TextView android:textSize="@dimen/dance_studio_media_controller_author_text" android:textStyle="bold" android:textColor="@android:color/white" android:gravity="end" android:layout_gravity="end" android:id="@id/tv_author" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="@dimen/dance_studio_media_controller_author_margin_left" />
+            </LinearLayout>
+            <LinearLayout android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <TextView android:textSize="@dimen/dance_studio_media_controller_desc_text" android:textColor="@android:color/white" android:id="@id/tv_desc" android:layout_width="@dimen/ns_0_dp" android:layout_height="wrap_content" android:layout_weight="1.0" />
+                <TextView android:textSize="@dimen/dance_studio_media_controller_publishtime_text" android:textColor="@android:color/white" android:gravity="end" android:layout_gravity="end" android:id="@id/tv_publishtime" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="@dimen/dance_studio_media_controller_publishtime_margin_left" />
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+</cn.nubia.redmagickyi.mainpage.dancestudio.ui.controller.MediaController>

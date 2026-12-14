@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/separat" android:layout_width="@dimen/ns_f24_dp" android:layout_height="@dimen/ns_20_dp" android:layout_marginTop="@dimen/ns_24_dp" android:src="@mipmap/pic_separator_land" />
+    <RelativeLayout android:id="@id/radio_btn_layout" android:layout_width="wrap_content" android:layout_height="@dimen/ns_32_dp">
+        <RadioGroup android:orientation="horizontal" android:id="@id/radio_group_action_and_skin" android:layout_width="@dimen/ns_176_dp" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layoutDirection="locale" android:layout_marginStart="@dimen/ns_18_dp">
+            <cn.nubia.redmagickyi.view.MarqueeView.MarqueeRadioButton android:textSize="@dimen/ns_14_dp" android:textColor="@drawable/playmate_radio_text_selector" android:ellipsize="marquee" android:gravity="center" android:id="@id/radio_skin" android:background="@drawable/playmate_radio_selector" android:layout_width="0.0dip" android:layout_height="wrap_content" android:button="@null" android:text="@string/redmagic_skin_mora_skin" android:singleLine="true" android:layout_weight="1.0" android:marqueeRepeatLimit="marquee_forever" android:paddingStart="@dimen/ns_8_dp" android:paddingEnd="@dimen/ns_8_dp" app:autoMirror="false" />
+            <cn.nubia.redmagickyi.view.MarqueeView.MarqueeRadioButton android:textSize="@dimen/ns_14_dp" android:textColor="@drawable/playmate_radio_text_selector" android:ellipsize="marquee" android:gravity="center" android:id="@id/radio_action" android:background="@drawable/playmate_radio_selector" android:layout_width="0.0dip" android:layout_height="wrap_content" android:button="@null" android:text="@string/redmagic_skin_mora_action" android:singleLine="true" android:layout_weight="1.0" android:marqueeRepeatLimit="marquee_forever" android:paddingStart="@dimen/ns_8_dp" android:paddingEnd="@dimen/ns_8_dp" app:autoMirror="false" />
+        </RadioGroup>
+    </RelativeLayout>
+    <FrameLayout android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="@dimen/ns_10_dp" android:layout_below="@id/radio_btn_layout">
+        <LinearLayout android:orientation="vertical" android:id="@id/action_layout_recycle_view" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layoutDirection="locale">
+            <cn.nubia.redmagickyi.view.RecyclerViewEmptySupport android:id="@id/recycle_view" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/skin_layout_recycle_view" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <cn.nubia.redmagickyi.view.RecyclerViewEmptySupport android:id="@id/recycle_view_skin" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/ns_2_dp" />
+        </LinearLayout>
+    </FrameLayout>
+</RelativeLayout>
