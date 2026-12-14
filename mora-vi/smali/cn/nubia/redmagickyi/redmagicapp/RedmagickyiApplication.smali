@@ -320,6 +320,12 @@
 
     invoke-static {p0}, Lcn/nubia/redmagickyi/util/e;->a(Landroid/app/Application;)Landroid/util/DisplayMetrics;
 
+    const-string v0, "APP"
+
+    const-string v1, "application onCreate"
+
+    invoke-static {p0, v0, v1}, Lcn/nubia/redmagickyi/redmagicapp/MoraLogger;->log(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;)V
+
     invoke-direct {p0}, Lcn/nubia/redmagickyi/redmagicapp/RedmagickyiApplication;->e()V
 
     invoke-static {}, Lb/a/e/g/a/b/a;->b()Lb/a/e/g/a/b/a;
@@ -366,16 +372,16 @@
 
     const/16 v2, 0x21
 
-    if-lt v3, v2, :cond_receiver_flags
+    if-lt v3, v2, :cond_receiver_legacy
 
-    invoke-virtual {p0, v0, v1}, Landroid/content/Context;->registerReceiver(Landroid/content/BroadcastReceiver;Landroid/content/IntentFilter;)Landroid/content/Intent;
-
-    goto :cond_receiver_done
-
-    :cond_receiver_flags
     const/4 v2, 0x4
 
     invoke-virtual {p0, v0, v1, v2}, Landroid/content/Context;->registerReceiver(Landroid/content/BroadcastReceiver;Landroid/content/IntentFilter;I)Landroid/content/Intent;
+
+    goto :cond_receiver_done
+
+    :cond_receiver_legacy
+    invoke-virtual {p0, v0, v1}, Landroid/content/Context;->registerReceiver(Landroid/content/BroadcastReceiver;Landroid/content/IntentFilter;)Landroid/content/Intent;
 
     :cond_receiver_done
 

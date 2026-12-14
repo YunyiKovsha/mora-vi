@@ -1838,6 +1838,36 @@
 
     invoke-super {p0, p1}, Lcn/nubia/redmagickyi/redmagicapp/j;->onCreate(Landroid/os/Bundle;)V
 
+    sget v3, Landroid/os/Build$VERSION;->SDK_INT:I
+
+    const/16 v4, 0x21
+
+    if-ge v3, v4, :cond_request_notifications
+
+    goto :cond_notifications_done
+
+    :cond_request_notifications
+    const-string v5, "android.permission.POST_NOTIFICATIONS"
+
+    invoke-virtual {p0, v5}, Landroid/app/Activity;->checkSelfPermission(Ljava/lang/String;)I
+
+    move-result v3
+
+    if-eqz v3, :cond_notifications_done
+
+    const/4 v4, 0x1
+
+    new-array v4, v4, [Ljava/lang/String;
+
+    const/4 v3, 0x0
+
+    aput-object v5, v4, v3
+
+    const/16 v3, 0x3e9
+
+    invoke-virtual {p0, v4, v3}, Landroid/app/Activity;->requestPermissions([Ljava/lang/String;I)V
+
+    :cond_notifications_done
     invoke-virtual {p0}, Landroid/app/Activity;->isInMultiWindowMode()Z
 
     move-result p1

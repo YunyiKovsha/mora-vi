@@ -119,6 +119,12 @@
 .method public onStartCommand(Landroid/content/Intent;II)I
     .locals 3
 
+    const-string v0, "CHARGE"
+
+    const-string v1, "launch service"
+
+    invoke-static {p0, v0, v1}, Lcn/nubia/redmagickyi/redmagicapp/MoraLogger;->log(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;)V
+
     new-instance v0, Landroid/content/Intent;
 
     const-class v1, Lcn/nubia/redmagickyi/redmagicapp/PowerChargeActivity;

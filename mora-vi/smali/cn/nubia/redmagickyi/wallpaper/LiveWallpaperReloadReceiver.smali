@@ -21,6 +21,10 @@
 
     move-result-object v0
 
+    const-string v1, "WALLPAPER"
+
+    invoke-static {p1, v1, v0}, Lcn/nubia/redmagickyi/redmagicapp/MoraLogger;->log(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;)V
+
     const-string v1, "cn.nubia.redmagickyi.action.RELOAD_LIVE_WALLPAPER"
 
     invoke-virtual {v1, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z

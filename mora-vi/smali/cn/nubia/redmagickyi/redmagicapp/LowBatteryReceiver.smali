@@ -254,6 +254,73 @@
     return-void
 .end method
 
+.method private e(Landroid/content/Context;)I
+    .locals 5
+
+    new-instance v0, Landroid/content/IntentFilter;
+
+    invoke-direct {v0}, Landroid/content/IntentFilter;-><init>()V
+
+    const-string v1, "android.intent.action.BATTERY_CHANGED"
+
+    invoke-virtual {v0, v1}, Landroid/content/IntentFilter;->addAction(Ljava/lang/String;)V
+
+    const/4 v1, 0x0
+
+    invoke-virtual {p1, v1, v0}, Landroid/content/Context;->registerReceiver(Landroid/content/BroadcastReceiver;Landroid/content/IntentFilter;)Landroid/content/Intent;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_done
+
+    const-string v1, "level"
+
+    const/4 v2, -0x1
+
+    invoke-virtual {v0, v1, v2}, Landroid/content/Intent;->getIntExtra(Ljava/lang/String;I)I
+
+    move-result v1
+
+    if-ltz v1, :cond_done
+
+    const-string v2, "scale"
+
+    const/16 v3, 0x64
+
+    invoke-virtual {v0, v2, v3}, Landroid/content/Intent;->getIntExtra(Ljava/lang/String;I)I
+
+    move-result v2
+
+    if-lez v2, :cond_scale
+
+    goto :cond_calculate
+
+    :cond_scale
+    const/16 v2, 0x64
+
+    :cond_calculate
+    const/16 v3, 0x64
+
+    mul-int v1, v1, v3
+
+    div-int v1, v1, v2
+
+    invoke-static {v1}, Ljava/lang/String;->valueOf(I)Ljava/lang/String;
+
+    move-result-object v4
+
+    const-string v3, "LOW_BATTERY"
+
+    invoke-static {p1, v3, v4}, Lcn/nubia/redmagickyi/redmagicapp/MoraLogger;->log(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;)V
+
+    return v1
+
+    :cond_done
+    const/4 v1, -0x1
+
+    return v1
+.end method
+
 
 # virtual methods
 .method public onReceive(Landroid/content/Context;Landroid/content/Intent;)V
@@ -262,6 +329,10 @@
     invoke-virtual {p2}, Landroid/content/Intent;->getAction()Ljava/lang/String;
 
     move-result-object v0
+
+    const-string v5, "LOW_BATTERY"
+
+    invoke-static {p1, v5, v0}, Lcn/nubia/redmagickyi/redmagicapp/MoraLogger;->log(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;)V
 
     const-string v1, "android.intent.action.BATTERY_CHANGED"
 
@@ -330,6 +401,14 @@
 
     div-int v1, v1, v2
 
+    invoke-static {v1}, Ljava/lang/String;->valueOf(I)Ljava/lang/String;
+
+    move-result-object v5
+
+    const-string v6, "LOW_BATTERY"
+
+    invoke-static {p1, v6, v5}, Lcn/nubia/redmagickyi/redmagicapp/MoraLogger;->log(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;)V
+
     invoke-direct {p0, p1, v1, v3}, Lcn/nubia/redmagickyi/redmagicapp/LowBatteryReceiver;->a(Landroid/content/Context;II)V
 
     return-void
@@ -338,7 +417,9 @@
     return-void
 
     :cond_low
-    const/4 v2, -0x1
+    invoke-direct {p0, p1}, Lcn/nubia/redmagickyi/redmagicapp/LowBatteryReceiver;->e(Landroid/content/Context;)I
+
+    move-result v2
 
     const/4 v4, -0x1
 
