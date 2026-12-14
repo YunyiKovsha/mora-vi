@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="alarm_days_of_week_fullname">
+        <item>星期日</item>
+        <item>星期一</item>
+        <item>週二</item>
+        <item>週三</item>
+        <item>週四</item>
+        <item>週五</item>
+        <item>星期六</item>
+    </string-array>
+    <string-array name="alarm_month_array">
+        <item>1月</item>
+        <item>二月</item>
+        <item>三月</item>
+        <item>4月</item>
+        <item>5 月</item>
+        <item>六月</item>
+        <item>7 月</item>
+        <item>8 月</item>
+        <item>九月</item>
+        <item>10月</item>
+        <item>11 月</item>
+        <item>12 月</item>
+    </string-array>
+    <string-array name="alarm_type">
+        <item>日期</item>
+        <item>起床</item>
+        <item>餐點</item>
+        <item>午休時間</item>
+        <item>鬧鐘</item>
+        <item>休眠</item>
+        <item>演習</item>
+        <item>學習</item>
+        <item>飲用水</item>
+    </string-array>
+    <string-array name="alarm_weeks">
+        <item>日</item>
+        <item>一</item>
+        <item>二</item>
+        <item>三</item>
+        <item>四</item>
+        <item>五</item>
+        <item>六</item>
+    </string-array>
+    <string-array name="model_info_key">
+        <item>年齡</item>
+        <item>Height</item>
+        <item>Weight</item>
+        <item>Age</item>
+        <item>Blood type</item>
+    </string-array>
+    <string-array name="model_info_value">
+        <item>2120 年 7 月 28 日</item>
+        <item>163公分</item>
+        <item>45公斤</item>
+        <item>@string/care_user_type_secret</item>
+        <item>Ω</item>
+    </string-array>
+    <string-array name="model_story_describe">
+        <item>到了 21 世紀末，由於人口快速增長，地球迅速達到 150 億人口，導致地球資源耗盡、環境崩潰。為了生存，人們不斷尋找可以生活的新行星，最後他們發現了「α-5#」行星。</item>
+        <item>「α-5#」行星上的新紅色能源被命名為「能源業力」。這種能量來源威力極大。人們開始了大移民計畫「Niravana」，且在 2100 年代初期完成了該計劃。</item>
+        <item>人類在遷移到「α-5#」星球後，人們開始稱自己為「新人類」。他們組成了「新宇宙開發聯盟」並建造了新的家園。同時，新能源的開發也迅速開始。但新事物永遠伴隨著未知的危險……</item>
+        <item>新能源的開發在早期並不順利。經常發生導致許多傷亡的爆炸事件。其中某些受傷的人受到能量輻射的影響，使身體功能增強數倍。但他們的意識卻受到了不可逆轉的損害，變得極度狂躁，難以控制。</item>
+        <item>這引起了反政府人士的注意，他們開始對這些發瘋的人進行實驗，目的是利用「業力」的力量來改變人類基因，以創造出狂戰士聯盟來推翻新宇宙開發聯盟。</item>
+        <item>新宇宙開發聯盟很快就注意到這項研究。聯盟迅速地剿滅了進行這些人類實驗的罪犯，並在失控之前終止了這個危險的實驗。</item>
+        <item>新宇宙開發聯盟在人類實驗事件後意識到，業力能量可能會導致人體發生極端變化，並且建立了專門研究業力能量的「迪特林研究中心」，以便人們能夠安全使用該能量的威力。</item>
+    </string-array>
+    <string-array name="model_story_describe_temp">
+        <item>業力能量的基本形式就像是高度集中的火焰，無法直接使用。需要溫度控制技術的協助才能安全釋放。在迪特林的領導下，新人類的冷卻技術出現了。</item>
+        <item>以冰和風為基礎的冷卻技術最為先進，對應的製冷材料也最為精密。這種以製冷為基礎的能源控制技術適用於各種領域，例如電源、醫療照護、武器設備等。</item>
+        <item>業力能量的利用引起了身分不明的外星文明的注意。從 2130 年開始，他們開始秘密地接觸「α-5#」星球，並迅速發現它的超能量。在 2132 年，他們發動了一系列資源掠奪戰爭。</item>
+        <item>新宇宙開發聯盟決定反擊並任命 Orion 為指揮官，組成並訓練 Red Magic 軍團。其中「氘衛隊」是頂尖隊伍，由 Orion 直接指揮。</item>
+        <item>戰爭爆發使「α-5#」星球不再是一個和平的地方。同時，新人類對地球的渴望隨著時間而加深。他們希望將業力引入家鄉，為地球帶來新生命。因此新宇宙開發聯盟計劃將一支戰士團隊派遣至地球執行「山撒拉計劃」，指揮官的女兒 Mora 是其中的一員。</item>
+        <item>在戰爭的高峰時期，Mora 被她的父親使用新開發的時光旅行裝置送回 21 世紀的地球。Orion 希望 Mora 可以在當時運用未來 100 年的技術拯救地球，並防止地球落入資源耗盡的未來。如此一來，就不需要去「α-5#」星球生存，也不會發生資源掠奪戰爭。</item>
+        <item>在時光旅行期間，團隊遭遇到空間時間扭曲。只有 Mora 成功抵達地球。然而，她的記憶受損，忘記了很多事情，包括如何使用各種裝置和她的父親。但她並沒有忘記自己對「山撒拉計劃」的使命。</item>
+        <item>在與 21 世紀的人性接觸並解釋其目的後，Mora 使用她帶來的未來裝置，將人類技術帶到前所未有的水準。雖然他們沒有業力能量，但有了 Mora 的協助，人類逐漸提升了使用地球能源資源的效率，使能源使用更乾淨且更便宜。</item>
+        <item>結果，地球上希望壟斷能源資源的邪惡力量開始散布有關 Mora 的謠言。雖然 Mora 的技術和體能都遠遠超越人類，但除了她的使命之外，她對自己的起源和成長一無所知。這增加了人們對這位神秘女孩的懷疑，甚至還有謠言說她是來自外星文明的人形武器，以摧毀人類文明。</item>
+        <item>儘管有這些謠言，女孩仍然堅定不移，堅信自己的正義使命。在支持者的幫助下，她加入了 Red Magic 學院，並成為能源問題的特別顧問。Mora 還成立了一個特殊行動團體，稱為「Red Magic 聯盟」，她擔任領導人，成員則為執行幹部，幫助解決世界各地的能源問題。</item>
+        <item>隨著時間的推移，Mora 出色的績效和領導技能贏得了許多學生的尊重和支持。Red Magic 聯盟成為高效協調的團隊，解決世界各地的能源問題，並促進清潔能源的發展。</item>
+        <item>然而，隨著 Red Magic 聯盟的興起及其影響力的擴大，邪惡勢力的對抗也隨之提升。曾經壟斷過能源資源的人覺得其主導地位受到威脅，他們發動了針對 Mora 和 Red Magic 聯盟的惡意攻擊和障礙。暗黑力量背後的主宰試圖操縱公眾意見，抹黑 Red Magic 聯盟的形象，甚至刺殺 Mora 以結束她的使命。</item>
+        <item>在這種情況下，Red Magic 聯盟的成員並不害怕挑戰，他們運用智慧和勇氣來抵抗黑暗的力量。Mora 透過她非凡的技術和決心，一次又一次地在困難中取得勝利。她不僅不斷突破能源技術，也積極倡導改變公眾意識，讓人們意識到清潔能源的重要性，並提倡永續發展的概念。</item>
+        <item>隨著時間過去，Red Magic 聯盟的聲譽持續上升，成為解決全球能源危機的重要力量。透過技術進步和人類努力，地球的能源供應逐漸多元化，人類開始朝向永續發展的未來邁進。</item>
+        <item>在長期對抗黑暗力量的鬥爭中，Red Magic 聯盟逐漸揭開邪惡力量的真正目的。事實證明，他們不僅追求利益和力量，背後還有更大的計畫，他們試圖透過操縱業力能量來控制整個地球的未來，並再次讓人類淪落至資源耗盡和環境崩潰的狀態。</item>
+    </string-array>
+    <string-array name="model_story_title">
+        <item>探索 α-5# 星球</item>
+        <item>新時代的開始</item>
+        <item>新人類的誕生</item>
+        <item>業力能量的代價</item>
+        <item>非法實驗</item>
+        <item>十字軍對抗違法者</item>
+        <item>拯救之日</item>
+        <item>冷卻技術</item>
+        <item>技術普及</item>
+        <item>星際大戰</item>
+        <item>氘衛隊</item>
+        <item>山撒拉計劃</item>
+        <item>在 21 世紀初重返地球</item>
+        <item>時光旅行的代價</item>
+        <item>幫助 21 世紀的人類</item>
+        <item>神秘女孩的過去</item>
+        <item>阿提克信仰</item>
+        <item>Red Magic 聯盟</item>
+        <item>暗殺</item>
+        <item>迎接挑戰</item>
+        <item>新能源時代</item>
+        <item>邪惡的目的</item>
+    </string-array>
+    <string-array name="tec_center_footer">
+        <item>在為裝置充電時，讓 Mora 進入能量補充艙重新充電。您仍然可以看到她在裡頭的樣子。</item>
+        <item>啟用後，將鬧鐘設定在凌晨 4:00 至 10:00 之間，Mora 會喚醒您。</item>
+        <item>當您裝置的電池電量低於特定值時，Mora 將立即提醒您避免突然斷電。</item>
+        <item>Mora 將出現在您的桌面上，您可以隨時與她更密切地互動！（點選影像以進入桌面設定）</item>
+        <item>@string/pet_descr</item>
+        <item>讓 Mora 提醒您每個重要時刻！</item>
+    </string-array>
+    <string-array name="tec_center_header">
+        <item>能量補充</item>
+        <item>Mora 覺醒</item>
+        <item>電池電力不足警示</item>
+        <item>首頁畫面互動式 Mora</item>
+        <item>@string/pet_title</item>
+        <item>@string/alarm_redmagickyi</item>
+    </string-array>
+</resources>

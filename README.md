@@ -7,6 +7,10 @@ You can download the <code>.apk</code> file from [releases](https://github.com/Y
 
 # Information
 
+This repository is [F4NT45Y](https://github.com/F4NT45Y)'s fork of
+[YunyiKovsha/mora-vi](https://github.com/YunyiKovsha/mora-vi), with respect
+to the upstream project and its contributors.
+
 This project is a fork of [Nubia Red Magic Ported Apps RM9P](https://github.com/N3kowarrior/Nubia-Red-Magick-Ported-Apps-RM9P), originally created by [N3kowarrior](https://github.com/N3kowarrior). I am not affiliated with the original author, and any modifications in this version are my own.
 
 > [!WARNING]
@@ -18,3 +22,39 @@ This project is a fork of [Nubia Red Magic Ported Apps RM9P](https://github.com/
 - Polishing the localization of Vietnamese (our Fatherland language).
 - Change voice language to Chinese and Japanese (for details, read release notes).
 - Removed some unused voice language packs.
+
+# Source and build
+
+The `mora-vi` directory contains the decompiled Apktool source used by this fork.
+The Vietnamese resources are complete, and the project can be rebuilt with
+Apktool 2.10.0:
+
+The bundled videos and voice clips are compressed to keep the APK smaller
+without changing their runtime paths or supported formats.
+
+```sh
+java -jar apktool.jar b mora-vi -o mora-vi.apk
+```
+
+# Known limitations
+
+- Charging animation is launched directly when Android reports
+  `ACTION_POWER_CONNECTED`, so no MacroDroid or other automation app is
+  required.
+- Alarm scheduling now opens the exact-alarm permission settings for the
+  current app when Android requires that permission.
+
+# Changelog
+
+## 2026-12-13
+
+- Added a direct `ACTION_POWER_CONNECTED` charging trigger.
+- Fixed the Energy Replenishment toggle by persisting it in app-private
+  storage.
+- Added a foreground-service launch path for Android 16 charging activity
+  restrictions.
+- Added live-wallpaper reload signaling so the homescreen matches the
+  wallpaper selected in the app.
+- Added Android 16 / SDK 36 support and 16 KB native-library alignment.
+- Recompressed runtime video and voice assets and removed test-only resources
+  to reduce APK size.

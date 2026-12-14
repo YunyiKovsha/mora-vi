@@ -1,0 +1,211 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string-array name="alarm_days_of_week_fullname">
+        <item>Chủ Nhật</item>
+        <item>Thứ Hai</item>
+        <item>Thứ Ba</item>
+        <item>Thứ Tư</item>
+        <item>Thứ Năm</item>
+        <item>Thứ Sáu</item>
+        <item>Thứ Bảy</item>
+    </string-array>
+    <string-array name="alarm_month_array">
+        <item>Tháng 1</item>
+        <item>Tháng 2</item>
+        <item>Tháng 3</item>
+        <item>Tháng 4</item>
+        <item>Tháng 5</item>
+        <item>Tháng 6</item>
+        <item>Tháng 7</item>
+        <item>Tháng 8</item>
+        <item>Tháng 9</item>
+        <item>Tháng 10</item>
+        <item>Tháng 11</item>
+        <item>Tháng 12</item>
+    </string-array>
+    <string-array name="alarm_type">
+        <item>Hẹn hò</item>
+        <item>Thức dậy</item>
+        <item>Ăn</item>
+        <item>Nghỉ trưa</item>
+        <item>Báo thức</item>
+        <item>Ngủ</item>
+        <item>Thể dục</item>
+        <item>Học tập</item>
+        <item>Uống nước</item>
+    </string-array>
+    <string-array name="alarm_weeks">
+        <item>CN</item>
+        <item>T2</item>
+        <item>T3</item>
+        <item>T4</item>
+        <item>T5</item>
+        <item>T6</item>
+        <item>T7</item>
+    </string-array>
+    <string-array name="model_info_key">
+        <item>Sinh nhật</item>
+        <item>Chiều cao</item>
+        <item>Cân nặng</item>
+        <item>Tuổi</item>
+        <item>Nhóm máu</item>
+    </string-array>
+    <string-array name="model_info_value">
+        <item>28/07/2120</item>
+        <item>163cm</item>
+        <item>45kg</item>
+        <item>@string/care_user_type_secret</item>
+        <item>Ω</item>
+    </string-array>
+    <string-array name="model_story_describe">
+        <item>Cuối thế kỷ 21, do sự bùng nổ dân số, dân số Trái Đất đã nhanh chóng đạt mốc 15 tỷ người, khiến tài nguyên trên Trái Đất gần như cạn kiệt và môi trường đứng trước bờ vực sụp đổ. Để sinh tồn, con người không ngừng tìm kiếm các hành tinh mới để sinh sống cho đến khi họ khám phá ra hành tinh \"α-5#\".</item>
+        <item>Hành tinh \"α-5#\" chứa một loại năng lượng mới màu đỏ được đặt tên là \"Karma\". Nguồn năng lượng này rất to lớn, do đó con người đã bắt đầu kế hoạch di cư toàn cầu \"Niravana\", toàn bộ kế hoạch được hoàn thành vào đầu thể kỷ 22.</item>
+        <item>Sau khi di cư đến hành tinh \"α-5#\", họ tự xưng mình là \"Tân Nhân loại - Neo Human\". Họ thành lập \"Liên minh Phát triển Tân Vũ trụ\" và xây dựng các cơ sở vật chất. Đồng thời, việc phát triển nguồn năng lượng mới cũng nhanh chóng bắt đầu. Thế nhưng, những điều mới mẻ luôn ẩn chứa những nguy hiểm tiềm tàng…</item>
+        <item>Trong giai đoạn khởi đầu, việc phát triển nguồn năng lượng mới không hề suôn sẻ. Thường xuyên xảy ra những vụ nổ lớn khiến nhiều nhân viên thương vong. Một số người còn bị bức xạ năng lượng ảnh hưởng, khiến các chức năng cơ thể của họ mạnh lên gấp nhiều lần. Nhưng ý thức của họ lại bị tổn thương không thể hồi phục. Họ trở nên dễ bị kích động và khó khống chế bản thân.</item>
+        <item>Điều này đã thu hút sự chú ý của những người phản chính phủ, họ tiến hành các thí nghiệm phi pháp lên những người bị kích động với ý đồ sử dụng sức mạnh của \"Karma\" để biến đổi gen con người, từ đó tạo ra một đội quân cuồng chiến binh hòng lật đổ Liên minh Phát triển Tân Vũ trụ.</item>
+        <item>Không lâu sau, Liên minh Phát triển Tân Vũ trụ phát hiện ra nghiên cứu này. Họ nhanh chóng phát động chiến dịch ngăn chặn những phần tử tội phạm và chấm dứt thí nghiệm nguy hiểm đó trước khi nó vượt quá tầm kiểm soát.</item>
+        <item>Sau sự cố thí nghiệm trên con người, mọi người nhận ra rằng năng lượng Karma có thể gây ra biến đổi to lớn cho cơ thể người, do đó Liên minh Phát triển Tân Vũ trụ đã thành lập \"Sở nghiên cứu Deterion\", chuyên môn nghiên cứu năng lượng Karma để mọi người có thể sử dụng một cách an toàn và giải phóng năng lượng thực sự.</item>
+    </string-array>
+    <string-array name="model_story_describe_temp">
+        <item>Dạng năng lượng Karma cơ bản giống như một ngọn lửa cháy tập trung và không thể sử dụng trực tiếp. Nó cần sự hỗ trợ từ công nghệ kiểm soát nhiệt độ để được giải phóng một cách an toàn. Dưới sự lãnh đạo của Deterion, công nghệ làm mát của Tân Nhân loại đã xuất hiện.</item>
+        <item>Công nghệ làm mát bằng băng và gió là tiên tiến nhất, và vật liệu làm lạnh tương ứng cũng là những vật liệu phức tạp nhất. Công nghệ kiểm soát năng lượng dựa trên vật liệu làm lạnh được áp dụng trong nhiều lĩnh vực như cung cấp điện, chăm sóc y tế, trang bị vũ khí, v.v…</item>
+        <item>Việc khai thác năng lượng Karma đã thu hút sự chú ý của các nền văn minh không xác định ngoài Trái Đất. Bắt đầu từ năm 2130, những nền văn minh này bắt đầu bí mật liên lạc với hành tinh \"α-5#\" và nhanh chóng phát hiện ra siêu năng lượng đó. Năm 2132, họ phát động một loạt các cuộc tấn công hòng cướp tài nguyên.</item>
+        <item>Liên minh Phát triển Tân Vũ trụ đã quyết định phản công và chọn Orion làm chỉ huy để thành lập và huấn luyện \"Chiến đội Hồng Ma - Red Magic\". Trong số đó, \"Tiểu đội Đao Phong\" do Orion trực tiếp chỉ huy là đội xuất sắc nhất.</item>
+        <item>Chiến tranh bùng nổ đã khiến hành tinh \"α-5#\" không còn là một nơi yên bình. Đồng thời, khao khát được quay lại Trái Đất của Tân Nhân loại cũng trở nên sâu sắc hơn theo thời gian. Họ hy vọng được đem Karma đến với quê hương của mình và mang lại cuộc sống mới cho Trái Đất. Liên minh Phát triển Tân Vũ trụ đã lên kế hoạch cử một nhóm chiến binh đến Trái Đất để thực hiện \"Kế hoạch Samsara\", và Mora - con gái của Orion, là một trong số đó.</item>
+        <item>Vào thời khắc cam go nhất của cuộc chiến, Mora được cha gửi đến Trái Đất thế kỷ 21 bằng thiết bị du hành thời gian mới phát triển. Orion hy vọng Mora có thể sử dụng công nghệ của tương lai 100 năm sau để cứu Trái Đất và ngăn Trái Đất rơi vào tình trạng cạn kiệt tài nguyên trong tương lai. Chỉ như vậy họ mới không cần phải đến hành tinh \"α-5#\" để sinh tồn và sẽ không phải trải qua cuộc chiến tranh cướp tài nguyên.</item>
+        <item>Trong quá trình du hành thời gian, nhóm của Mora đã gặp phải sự cố biến dạng không - thời gian. Chỉ có Mora là đến được Trái Đất. Tuy nhiên, ký ức của cô đã bị hủy hoại và cô đã quên đi rất nhiều thứ, bao gồm cách để sử dụng nhiều loại thiết bị và cả cha cô. Nhưng cô vẫn không quên sứ mệnh của mình về \"Kế hoạch Samsara\".</item>
+        <item>Sau khi liên hệ và giải thích mục đích của mình với những người ở thế kỷ 21, Mora đã sử dụng các thiết bị tương lai mà cô mang theo để đưa công nghệ của loài người lên một tầm cao mới. Mặc dù họ không có năng lượng Karma, nhưng với sự giúp đỡ của Mora, họ đã dần cải thiện được hiệu suất sử dụng các nguồn năng lượng của Trái Đất cũng như biết cách sử dụng năng lượng sạch và tiết kiệm hơn.</item>
+        <item>Do đó, các thế lực tà ác đang âm mưu độc chiếm tài nguyên năng lượng trên Trái Đất bắt đầu khuấy động các tin đồn về Mora. Mặc dù Mora có công nghệ và thể chất vượt xa loài người, nhưng cô lại không nhớ gì về nguồn gốc và quá trình lớn lên của chính mình, ngoại trừ sứ mệnh của cô. Điều này làm dấy lên sự nghi ngờ của một số người về cô gái bí ẩn này, và thậm chí còn có tin đồn rằng cô ấy là vũ khí hình người được gửi đến từ một nền văn minh ngoài Trái Đất để phá hủy nền văn minh loài người.</item>
+        <item>Bất chấp những tin đồn này, cô gái vẫn kiên định và tin tưởng chắc chắn vào sự chính đáng trong sứ mệnh của mình. Với sự giúp đỡ của những người ủng hộ, cô gia nhập Học viện Hồng Ma và trở thành cố vấn đặc biệt cho các vấn đề năng lượng. Mora còn thành lập một nhóm hành động đặc biệt tên là \"Liên minh Hồng Ma\". Tại đây, cô đóng vai trò là lãnh đạo và các thành viên được gọi là cán bộ điều hành, hỗ trợ giải quyết các vấn đề về năng lượng trên toàn thế giới.</item>
+        <item>Theo thời gian, thành tích xuất sắc và kỹ năng lãnh đạo của Mora đã mang lại cho cô sự tôn trọng và hỗ trợ của nhiều học sinh. Liên minh Hồng Ma đã trở thành một nhóm hiệu quả và được điều phối phù hợp để giải quyết các vấn đề về năng lượng trên toàn thế giới và thúc đẩy sự phát triển của năng lượng sạch.</item>
+        <item>Tuy nhiên, Liên minh Hồng Ma nổi lên và lan rộng sức ảnh hưởng cũng làm leo thang sự dè chừng của các thế lực tà ác. Những người từng độc quyền về tài nguyên năng lượng bắt đầu cảm thấy rằng sự thống trị của họ đang bị đe dọa, và họ đã phát động những cuộc tấn công độc hại và gây cản trở để chống lại Mora và Liên minh Hồng Ma. Kẻ chủ mưu đằng sau những thế lực đen tối này cố gắng thao túng dư luận, bôi nhọ hình ảnh của Liên minh Hồng Ma và thậm chí còn cố ám sát Mora hòng chấm dứt sứ mệnh của cô.</item>
+        <item>Trong tình huống đó, các thành viên của Liên minh Hồng Ma đã không ngại thử thách và sử dụng trí tuệ cùng lòng can đảm của mình để chống lại âm mưu của các thế lực đen tối. Mora đã giành được chiến thắng trước những khó khăn hết lần này đến lần khác nhờ công nghệ và nghị lực phi thường của cô. Cô không chỉ liên tục đạt được những bước tiến mới trong công nghệ năng lượng mà còn tích cực chủ trương thay đổi nhận thức của công chúng, giúp mọi người nhận thức được tầm quan trọng của năng lượng sạch và thúc đẩy khái niệm phát triển bền vững.</item>
+        <item>Thời gian trôi qua, danh tiếng của Liên minh Hồng Ma tiếp tục tăng lên, và họ đã trở thành một lực lượng quan trọng trong lĩnh vực giải quyết cuộc khủng hoảng năng lượng toàn cầu. Nhờ những tiến bộ về công nghệ và nỗ lực của con người, nguồn cung năng lượng của Trái Đất dần được đa dạng hóa và con người bắt đầu hướng tới một tương lai bền vững hơn.</item>
+        <item>Trong cuộc đấu tranh lâu dài chống lại các thế lực đen tối, Liên minh Hồng Ma cũng dần khám phá ra mục đích thực sự của các thế lực đó. Thì ra họ không chỉ theo đuổi lợi ích và quyền lực, mà còn đang theo đuổi một kế hoạch lớn hơn đằng sau đó - họ đang cố gắng kiểm soát tương lai của toàn bộ hành tinh bằng cách thao túng năng lượng Karma để một lần nữa đẩy con người vào tình trạng cạn kiệt tài nguyên và sụp đổ môi trường.</item>
+    </string-array>
+    <string-array name="model_story_title">
+        <item>Hành tinh α-5#</item>
+        <item>Kỷ nguyên mới mở ra</item>
+        <item>Khai sinh Tân Nhân loại</item>
+        <item>Cái giá của Karma</item>
+        <item>Thí nghiệm phi pháp</item>
+        <item>Ngăn chặn tội phạm</item>
+        <item>Hoá nguy thành an</item>
+        <item>Công nghệ làm mát</item>
+        <item>Phổ biến công nghệ</item>
+        <item>Chiến tranh liên sao</item>
+        <item>Tiểu đội Đao Phong</item>
+        <item>Kế hoạch Samsara</item>
+        <item>Trái Đất thế kỷ 21</item>
+        <item>Cái giá của du hành thời gian</item>
+        <item>Trợ giúp con người thế kỷ 21</item>
+        <item>Cô gái nguồn gốc bí ẩn</item>
+        <item>Niềm tin vững chắc</item>
+        <item>Liên minh Hồng Ma</item>
+        <item>Ám sát bất thành</item>
+        <item>Vượt qua thử thách</item>
+        <item>Kỷ nguyên năng lượng mới</item>
+        <item>Âm mưu xấu xa to lớn</item>
+    </string-array>
+    <string-array name="tec_center_footer">
+        <item>Để Mora vào khoang sạc và nạp năng lượng trong khi đang sạc thiết bị của bạn. Bạn có thể nhìn thấy cô ấy ở bên trong.</item>
+        <item>Sau khi bật, báo thức từ 04:00 đến 10:00 sáng sẽ do Mora đích thân đánh thức bạn~</item>
+        <item>Khi mức pin của thiết bị quá thấp, Mora sẽ cảnh báo bạn để tránh tình trạng tắt nguồn đột ngột.</item>
+        <item>Mora sẽ xuất hiện trên màn hình của bạn và bạn có thể tương tác với cô ấy mọi lúc mọi nơi~</item>
+        <item>@string/pet_descr</item>
+        <item>Hãy để Mora nhắc nhở bạn vào những khoảnh khắc quan trọng~</item>
+    </string-array>
+    <string-array name="tec_center_header">
+        <item>Khoang sạc</item>
+        <item>Mora WakeUp</item>
+        <item>Cảnh báo pin</item>
+        <item>Mora Live2D</item>
+        <item>@string/pet_title</item>
+        <item>@string/alarm_redmagickyi</item>
+    </string-array>
+    <string-array name="nubia_months_full">
+        <item>1</item>
+        <item>2</item>
+        <item>3</item>
+        <item>4</item>
+        <item>5</item>
+        <item>6</item>
+        <item>7</item>
+        <item>8</item>
+        <item>9</item>
+        <item>10</item>
+        <item>11</item>
+        <item>12</item>
+    </string-array>
+    <string-array name="nubia_months_short">
+        <item>1</item>
+        <item>2</item>
+        <item>3</item>
+        <item>4</item>
+        <item>5</item>
+        <item>6</item>
+        <item>7</item>
+        <item>8</item>
+        <item>9</item>
+        <item>10</item>
+        <item>11</item>
+        <item>12</item>
+    </string-array>
+    <string-array name="nubia_weeks_full">
+        <item>chủ nhật</item>
+        <item>thứ hai</item>
+        <item>thứ ba</item>
+        <item>thứ tư</item>
+        <item>thứ năm</item>
+        <item>thứ sáu</item>
+        <item>thứ bảy</item>
+    </string-array>
+    <string-array name="nubia_weeks_short">
+        <item>chủ nhật</item>
+        <item>thứ hai</item>
+        <item>thứ ba</item>
+        <item>thứ tư</item>
+        <item>thứ năm</item>
+        <item>thứ sáu</item>
+        <item>thứ bảy</item>
+    </string-array>
+    <string-array name="redmagic_broadcast_game_cf_scene">
+        <item>Vào trận đấu</item>
+        <item>Địch đặt C4</item>
+        <item>Bên ta đặt C4</item>
+        <item>Cảnh báo C4 sắp nổ</item>
+        <item>Súng chính còn ít hơn 5 viên đạn</item>
+    </string-array>
+    <string-array name="redmagic_broadcast_game_codm_scene">
+        <item>Vào trận chiến</item>
+        <item>Nhắc nạp đạn</item>
+        <item>Kẻ địch đặt bom</item>
+        <item>Bên ta đặt bom</item>
+        <item>Gỡ bom thành công</item>
+    </string-array>
+    <string-array name="redmagic_broadcast_game_genshin_scene">
+        <item>Người chơi vào game</item>
+        <item>Tải hiệu ứng chuyển tiếp</item>
+        <item>Có người xin vào thế giới</item>
+    </string-array>
+    <string-array name="redmagic_broadcast_game_king_scene">
+        <item>Đếm ngược hồi sinh</item>
+        <item>Thông báo hồi sinh bùa đỏ/xanh</item>
+        <item>Thông báo Long Vương xuất hiện</item>
+        <item>Thông báo Bạo Chúa Thống Trị xuất hiện</item>
+    </string-array>
+    <string-array name="redmagic_broadcast_game_lolm_scene">
+        <item>Đếm ngược hồi sinh</item>
+        <item>Thông báo làm mới kỹ năng cắm mắt</item>
+        <item>Nhắc mua trang bị</item>
+    </string-array>
+    <string-array name="redmagic_broadcast_game_peace_scene">
+        <item>Thông báo mở vòng chung kết</item>
+        <item>Thông báo máu thấp</item>
+        <item>Thông báo số người dưới 75 trên chiến trường</item>
+        <item>Thông báo số người dưới 50 trên chiến trường</item>
+        <item>Thông báo số người trong chiến trường dưới 25</item>
+        <item>Thông báo số người dưới 10 trên chiến trường</item>
+        <item>Nhắc nhở vào khu vực an toàn</item>
+    </string-array>
+</resources>

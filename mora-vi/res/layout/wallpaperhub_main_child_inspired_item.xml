@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/item_layout" android:layout_width="fill_parent" android:layout_height="@dimen/ns_186_dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <cn.nubia.redmagickyi.guide.view.RoundImageView android:id="@id/item_image" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="centerCrop" android:layout_marginStart="@dimen/ns_4_dp" app:boarderColor="@color/purple_1F4E3DA5" app:boarderWidth="@dimen/ns_2_dp" app:radius="@dimen/ns_4_dp" />
+    <ImageView android:layout_gravity="start|center|top" android:id="@id/newadd_image" android:background="@mipmap/mainpage_newadd_icon" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/ns_8_dp" />
+    <cn.nubia.redmagickyi.view.MarqueeView.MarqueeTextView android:layout_gravity="bottom" android:id="@id/using_image" android:visibility="gone" android:layout_marginBottom="@dimen/ns_8_dp" style="@style/redmagic_inuse" />
+</FrameLayout>

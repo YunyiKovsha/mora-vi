@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="alarm_days_of_week_fullname">
+        <item>Niedziela</item>
+        <item>Poniedziałek</item>
+        <item>Wtorek</item>
+        <item>Środa</item>
+        <item>Czwartek</item>
+        <item>Piątek</item>
+        <item>Sobota</item>
+    </string-array>
+    <string-array name="alarm_month_array">
+        <item>Styczeń</item>
+        <item>Luty</item>
+        <item>Marzec</item>
+        <item>Kwiecień</item>
+        <item>Maj</item>
+        <item>Czerwiec</item>
+        <item>Lipiec</item>
+        <item>Sierpień</item>
+        <item>Wrzesień</item>
+        <item>Październik</item>
+        <item>Listopad</item>
+        <item>Grudzień</item>
+    </string-array>
+    <string-array name="alarm_type">
+        <item>Data</item>
+        <item>Wstań</item>
+        <item>Posiłek</item>
+        <item>Przerwa południowa</item>
+        <item>Alarm</item>
+        <item>Uśpienie</item>
+        <item>Przykład</item>
+        <item>Szkoła</item>
+        <item>Pij wodę</item>
+    </string-array>
+    <string-array name="alarm_weeks">
+        <item>Nie</item>
+        <item>Pon</item>
+        <item>Wt</item>
+        <item>Śro</item>
+        <item>Cz</item>
+        <item>Pt</item>
+        <item>So</item>
+    </string-array>
+    <string-array name="model_info_key">
+        <item>Urodziny</item>
+        <item>Wysokość</item>
+        <item>Waga</item>
+        <item>Wiek</item>
+        <item>Grupa krwi</item>
+    </string-array>
+    <string-array name="model_info_value">
+        <item>28 lipca 2120 r.</item>
+        <item>163 cm</item>
+        <item>45 kg</item>
+        <item>@string/care_user_type_secret</item>
+        <item>Ω</item>
+    </string-array>
+    <string-array name="model_story_describe">
+        <item>Pod koniec XXI wieku liczba ludności Ziemi szybko wzrosła do 15 miliardów, co spowodowało, że zasoby planety uległy prawie całkowitemu wyczerpaniu, a środowisko naturalne znalazło się na skraju zagłady. Aby przetrwać, ludzie wciąż poszukują nowych planet, na których mogliby żyć, dopóki nie odkryją planety \"α-5#\".</item>
+        <item>Nowe źródło czerwonej energii na planecie \"α-5#\" nosi nazwę \"energii Karmy\". To źródło energii skrywało w sobie potężną moc. Ludzie rozpoczęli globalny plan migracji, \"Niravana\", który został ukończony na początku 2100 roku.</item>
+        <item>Po migracji na \"α-5#\" jej mieszkańcy zaczęli nazywać się \"neo-ludźmi\". Utworzyli \"Nowy Sojusz Rozwoju Kosmicznego\" i zbudowali rozwinęli swoją nową ojczyznę. W międzyczasie szybko rozpoczął się rozwój nowego źródła energii. Ale nowe rzeczy zawsze wiążą się z nieznanymi niebezpieczeństwami...</item>
+        <item>Rozwój nowego źródła energii na wczesnych etapach nie przebiegał płynnie. Często dochodziło do eksplozji, które pociągały za sobą wiele ofiar. Niektórzy z rannych zostali dotknięci promieniowaniem energetycznym, które kilkakrotnie wzmocniło ich funkcje życiowe. Jednak ich świadomość została nieodwracalnie upośledzona, a oni sami stawali się niezwykle skłonni do maniakalnych zachowań i trudni do kontrolowania.</item>
+        <item>Przyciągnęło to uwagę organizacji antyrządowych, które zaczęły eksperymentować z ofiarami tego szaleństwa z zamiarem wykorzystania mocy \"Karmy\" do przekształcenia ludzkich genów w celu utworzenia koalicji dzikich wojowników, aby obalić Nowy Sojusz Rozwoju Kosmicznego.</item>
+        <item>Nie minęło wiele czasu zanim Nowy Sojusz Rozwoju Kosmicznego zauważył te eksperymenty. Szybko zlikwidowano sprawców eksperymentów na ludziach i zakończono ten niebezpieczny proceder, zanim wymknął się spod kontroli.</item>
+        <item>Po tych wydarzeniach Sojusz zdał sobie sprawę, że energia Karmy może powodować ekstremalne zmiany w ludzkim ciele i założył \"Instytut badań Dittrin\", który zajmuje się badaniem energii Karmy, aby ludzie mogli bezpiecznie wykorzystać jej moc.</item>
+    </string-array>
+    <string-array name="model_story_describe_temp">
+        <item>Podstawowa forma energii Karmy jest jak wysoce skoncentrowany płomień, którego nie można użyć bezpośrednio. W celu bezpiecznego uwolnienia mocy wymagana jest technologia kontroli temperatury. Pod przywództwem instytutu Dittrin neo-ludzie opracowali wyjątkową technologię chłodzenia.</item>
+        <item>Jest ona wysoce zaawansowana i oparta na lodzie i wietrze, a pozostałe wykorzystywane w niej materiały chłodnicze są niezwykle skomplikowane. Ta technologia sterowania energią oparta na chłodzeniu jest stosowana w różnych dziedzinach, takich jak zasilanie, opieka medyczna, sprzęt wojskowy itp.</item>
+        <item>Wykorzystanie energii Karmy przyciągnęło uwagę niezidentyfikowanych cywilizacji pozaziemskich. Począwszy od 2130 roku zaczęły one potajemnie kontaktować się z planetą \"α-5#\" i szybko odkryły na niej superenergię. W 2132 r. rozpoczęły serię wojen mających na celu grabież zasobów.</item>
+        <item>Nowy Sojusz Rozwoju Kosmicznego zdecydował się na kontratak i wyznaczył Oriona na dowódcę, który miał stworzyć i wyszkolić Armię Czerwonej Magii. Wśród licznych jednostek najlepszą był oddział \"Awangarda Deuterium\" dowodzony bezpośrednio przez Oriona.</item>
+        <item>Wybuch wojny sprawił, że planeta \"α-5#\" przestała być spokojnym miejscem. W tym samym czasie tęsknota neo-ludzi za Ziemią pogłębiała się. Chcieli sprowadzić Karmę do swojej dawnej ojczyzny i dać jej nowe życie. Nowy Sojusz Rozwoju Kosmicznego planował wysłać na Ziemię drużynę wojowników w celu realizacji \"Planu Samsara\" – wśród nich była córka Oriona, Mora.</item>
+        <item>W szczytowym momencie wojen Mora została wysłana przez swojego ojca na Ziemię z XXI wieku za pomocą nowo opracowanego urządzenia do podróży w czasie. Orion miał nadzieję, że Mora wykorzysta technologię przyszłości, aby uratować Ziemię i zapobiec wyczerpaniu jej zasobów. W ten sposób nie byłoby potrzeby przeprowadzki na planetę \"α-5#\" dla przetrwania i nie byłoby wojen z obcymi.</item>
+        <item>W czasie podróży zespół napotkał zniekształcenia w czasie. Tylko Mora dotarła na Ziemię. Jednak jej wspomnienia uległy uszkodzeniu i zapomniała o wielu rzeczach, w tym o tym, jak korzystać z różnych urządzeń i ojca. Ale nie zapomniała o swojej misji w \"Planie Samsara\".</item>
+        <item>Po skontaktowaniu się z ludzkością w XXI wieku i wyjaśnieniu jej celu Mora wykorzystała przyszłe urządzenia, które nosiła ze sobą, aby rozwinąć ludzką technologię na niespotykany dotąd poziom. Mimo że nie mieli energii Karmy, z pomocą Mora ludzie stopniowo zwiększali swoją efektywność w wykorzystaniu zasobów energetycznych Ziemi i sprawili, że zużycie energii było czystsze i tańsze.</item>
+        <item>W rezultacie złe siły na Ziemi, które miały nadzieję zmonopolizować zasoby energii, zaczęły podsycać plotki na temat Mory. Chociaż Mora posiadała technologię i zdolności fizyczne znacznie przewyższające ludzi, nie miała pojęcia o swoim pochodzeniu i wychowaniu, z wyjątkiem swojej misji. Zwiększyło to podejrzenia niektórych ludzi wobec tej tajemniczej dziewczyny, a nawet pojawiły się plotki, że była ona humanoidalną bronią wysłaną przez pozaziemską cywilizację w celu zniszczenia ludzkiej cywilizacji.</item>
+        <item>Pomimo tych plotek, dziewczyna pozostała niewzruszona i mocno wierzyła w słuszność swojej misji. Z pomocą swoich zwolenników dołączyła do Akademii Czerwonej Magii i została specjalnym doradcą ds. energii. Aby ułatwić rozwiązanie problemów związanych z energią na całym świecie, Mora utworzyła również grupę do zadań specjalnych zwaną \"Unią Czerwonej Magii\", gdzie pełniła funkcję przywódcy, a członkowie byli określani jako oficerowie wykonawczy.</item>
+        <item>Z czasem wybitne umiejętności przywódcze Mory dały jej szacunek i wsparcie wielu jej uczniów. Unia Czerwonej Magii stała się wydajnym i dobrze skoordynowanym zespołem, rozwiązującym problemy energetyczne na całym świecie i promującym rozwój czystej energii.</item>
+        <item>Jednak w miarę jak Unia Czerwonej Magii zyskiwała na znaczeniu, a jej wpływ się rozszerzał, eskalował również opór wrogich sił zła. Ci, którzy niegdyś zmonopolizowali zasoby energetyczne, uznali, że ich dominacja jest zagrożona i zaczęli wyprowadzać złośliwe ataki oraz rzucać Morze i Unii Czerwonej Magii kłody pod nogi. Mroczne siły próbowały manipulować opinią publiczną i oczerniać wizerunek Unii Czerwonej Magii, a nawet zamordować Morę, aby zakończyć jej misję.</item>
+        <item>W tej sytuacji członkowie Unii Czerwonej Magii nie bali się wyzwań i wykorzystali swoją mądrość i odwagę, aby oprzeć się spiskom mrocznych sił. Mora wielokrotnie radziła sobie z trudnościami dzięki niezwykłej technologii i determinacji. Nie tylko nieustannie rozwijała technologie energetyczne, ale także aktywnie opowiadała się za zmianą świadomości społecznej, wyjaśniając ludziom znaczenie czystej energii i promując koncepcję zrównoważonego rozwoju.</item>
+        <item>W miarę upływu czasu reputacja Unii Czerwonej Magii stale rosła i stali się oni ważną siłą w rozwiązywaniu globalnego kryzysu energetycznego. Dzięki postępowi technologicznemu i wysiłkom człowieka potrzeby energetyczne Ziemi stopniowo się zmieniały, a ludzkość zaczęła zmierzać w kierunku zrównoważonej przyszłości.</item>
+        <item>W długiej walce z mrocznymi siłami Unia Czerwonej Magii stopniowo odkrywała ich prawdziwy cel. Okazało się, że nie chodziło im tylko o interesy i władzę, lecz kierowali się większym planem – próbowali sterować przyszłością całej planety poprzez manipulowanie energią Karmy, aby po raz kolejny pogrążyć ludzkość w stanie wyczerpania zasobów i załamania środowiskowego.</item>
+    </string-array>
+    <string-array name="model_story_title">
+        <item>Odkryj planetę -5#</item>
+        <item>Początek nowej ery</item>
+        <item>Narodziny neo-człowieka</item>
+        <item>Koszt energii Karmy</item>
+        <item>Nielegalne eksperymenty</item>
+        <item>Krucjata przeciwko łamiącym prawo</item>
+        <item>Uratuj dzień</item>
+        <item>Technologia chłodzenia</item>
+        <item>Popularyzacja technologii</item>
+        <item>Wojny międzygwiezdne</item>
+        <item>Zespół Awangarda Deuterium</item>
+        <item>Plan Samsara</item>
+        <item>Powrót na Ziemię z początku XXI wieku</item>
+        <item>Koszt podróży w czasie</item>
+        <item>Pomoc ludzkości w XXI wieku</item>
+        <item>Tajemnicza przeszłość dziewczyny</item>
+        <item>Niezachwiana wiara</item>
+        <item>Unia Czerwonej Magii</item>
+        <item>Zabójstwo</item>
+        <item>Podejmij wyzwanie</item>
+        <item>Nowa era energii</item>
+        <item>Zły cel</item>
+    </string-array>
+    <string-array name="tec_center_footer">
+        <item>Podczas ładowania urządzenia pozwól Morze wejść do komory uzupełniania energii w celu uzupełnienia zapasów. Nadal możesz zobaczyć, jak wygląda w środku.</item>
+        <item>Po włączeniu ustaw budzik między 4:00 a 10:00 rano, a Mora Cię obudzi.</item>
+        <item>Gdy poziom naładowania baterii urządzenia spadnie poniżej określonej wartości, Mora natychmiast powiadomi Cię, aby uniknąć nagłego braku zasilania.</item>
+        <item>Mora pojawi się na Twoim pulpicie i możesz w każdej chwili nawiązać z nią bliższą interakcję! (Dotknij obrazu, aby przejść do ustawień pulpitu)</item>
+        <item>@string/pet_descr</item>
+        <item>Pozwól, aby Mora przypominała Ci o ważnych chwilach!</item>
+    </string-array>
+    <string-array name="tec_center_header">
+        <item>Uzupełnianie energii</item>
+        <item>Przebudzenie Mory</item>
+        <item>Alarm niskiego poziomu naładowania baterii</item>
+        <item>Interaktywna Mora na ekranie głównym</item>
+        <item>@string/pet_title</item>
+        <item>@string/alarm_redmagickyi</item>
+    </string-array>
+</resources>

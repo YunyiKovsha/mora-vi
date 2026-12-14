@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="@dimen/ns_32_dp" android:width="@dimen/ns_32_dp" android:viewportWidth="32.0" android:viewportHeight="32.0"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <path android:fillColor="#ffeaeaea" android:pathData="M16,1.845L27.392,8.423L27.392,21.577L16,28.155L4.608,21.577L4.608,8.423L16,1.845Z" android:strokeColor="#ffffffff" android:strokeWidth="2.0" android:fillType="evenOdd" />
+    <path android:fillColor="#00000000" android:pathData="M16,2.423L26.892,8.711L26.892,21.289L16,27.577L5.108,21.289L5.108,8.711L16,2.423Z" android:strokeColor="#ff000000" android:strokeWidth="1.0" android:strokeAlpha="0.5" android:fillType="evenOdd" />
+    <group>
+        <clip-path android:pathData="M16,3l10.392,6l0,12l-10.392,6l-10.392,-6l0,-12z" />
+        <path android:fillColor="#ff625ef4" android:pathData="M16,15l10.392,6l-10.392,6l-10.392,-6z" android:strokeColor="#00000000" android:strokeWidth="1.0" android:strokeAlpha="0.4" android:fillAlpha="0.4" android:fillType="evenOdd" />
+    </group>
+    <group>
+        <clip-path android:pathData="M16,3l10.392,6l0,12l-10.392,6l-10.392,-6l0,-12z" />
+        <path android:fillColor="#ffffffff" android:pathData="M16,8l6.062,3.5l0,7l-6.062,3.5l-6.062,-3.5l0,-7z" android:strokeColor="#00000000" android:strokeWidth="1.0" android:fillType="evenOdd" />
+    </group>
+    <group>
+        <clip-path android:pathData="M16,3l10.392,6l0,12l-10.392,6l-10.392,-6l0,-12z" />
+        <path android:fillColor="#ff76d5fc" android:pathData="M16,3l10.392,6l-10.392,6l-10.392,-6z" android:strokeColor="#00000000" android:strokeWidth="1.0" android:strokeAlpha="0.26" android:fillAlpha="0.26" android:fillType="evenOdd" />
+    </group>
+    <group>
+        <clip-path android:pathData="M16,3l10.392,6l0,12l-10.392,6l-10.392,-6l0,-12z" />
+        <path android:fillColor="#fff76666" android:pathData="M4,8l12,7l0,16l-12,0z" android:strokeColor="#00000000" android:strokeWidth="1.0" android:fillAlpha="0.2" android:fillType="evenOdd" />
+    </group>
+</vector>
