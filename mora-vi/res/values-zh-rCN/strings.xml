@@ -652,4 +652,9 @@
     <string name="mora_charging_notification_title">Mora充电</string>
     <string name="mora_low_battery_notification_title">Mora电量不足</string>
     <string name="mora_low_battery_notification_text">电量为%d%%。请尽快为Mora充电。</string>
+    <string name="mora_log_title">Mora诊断日志</string>
+    <string name="mora_log_description">点击“分享”，将Mora日志发送给开发者。</string>
+    <string name="mora_log_share">分享Mora日志</string>
+    <string name="mora_log_share_chooser">分享Mora日志</string>
+    <string name="mora_log_launcher_label">Mora日志</string>
 </resources>

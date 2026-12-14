@@ -652,4 +652,9 @@ Please check the network or refresh and try again"</string>
     <string name="mora_charging_notification_title">Mora charging</string>
     <string name="mora_low_battery_notification_title">Mora low battery</string>
     <string name="mora_low_battery_notification_text">Battery is at %d%%. Charge Mora soon.</string>
+    <string name="mora_log_title">Mora diagnostic logs</string>
+    <string name="mora_log_description">Tap Share to send the Mora log to the developer.</string>
+    <string name="mora_log_share">Share Mora logs</string>
+    <string name="mora_log_share_chooser">Share Mora logs</string>
+    <string name="mora_log_launcher_label">Mora logs</string>
 </resources>

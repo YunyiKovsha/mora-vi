@@ -6594,4 +6594,9 @@
     <public type="string" name="mora_charging_notification_title" id="0x7f0f0271" />
     <public type="string" name="mora_low_battery_notification_title" id="0x7f0f026f" />
     <public type="string" name="mora_low_battery_notification_text" id="0x7f0f0270" />
+    <public type="string" name="mora_log_title" id="0x7f0f0272" />
+    <public type="string" name="mora_log_description" id="0x7f0f0273" />
+    <public type="string" name="mora_log_share" id="0x7f0f0274" />
+    <public type="string" name="mora_log_share_chooser" id="0x7f0f0275" />
+    <public type="string" name="mora_log_launcher_label" id="0x7f0f0276" />
 </resources>

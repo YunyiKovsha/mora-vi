@@ -62,7 +62,7 @@
     <uses-feature android:name="android.hardware.camera.front" android:required="false"/>
     <application android:allowBackup="false" android:appComponentFactory="androidx.core.app.CoreComponentFactory" android:extractNativeLibs="true" android:icon="@mipmap/ic_launcher" android:label="@string/app_name" android:name="cn.nubia.redmagickyi.redmagicapp.RedmagickyiApplication" android:requestLegacyExternalStorage="true" android:resizeableActivity="false" android:supportsRtl="true" android:theme="@style/UnityThemeSelector.Translucent" android:usesCleartextTraffic="true">
         <activity android:exported="true" android:name="cn.nubia.redmagickyi.redmagicapp.MoraLogActivity" android:theme="@style/BaseLandscapeActivityTheme"/>
-        <activity-alias android:enabled="true" android:exported="true" android:icon="@mipmap/ic_launcher" android:label="Mora logs" android:name="cn.nubia.redmagickyi.MoraLogs" android:targetActivity="cn.nubia.redmagickyi.redmagicapp.MoraLogActivity">
+        <activity-alias android:enabled="true" android:exported="true" android:icon="@mipmap/ic_launcher" android:label="@string/mora_log_launcher_label" android:name="cn.nubia.redmagickyi.MoraLogs" android:targetActivity="cn.nubia.redmagickyi.redmagicapp.MoraLogActivity">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN"/>
                 <category android:name="android.intent.category.LAUNCHER"/>
