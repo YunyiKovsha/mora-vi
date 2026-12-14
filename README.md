@@ -58,3 +58,8 @@ java -jar apktool.jar b mora-vi -o mora-vi.apk
 - Added Android 16 / SDK 36 support and 16 KB native-library alignment.
 - Recompressed runtime video and voice assets and removed test-only resources
   to reduce APK size.
+
+## 2026-12-14
+
+- Added GitHub Actions workflows for reproducible APK builds and signed
+  release publishing.

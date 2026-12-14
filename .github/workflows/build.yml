@@ -1,0 +1,66 @@
+name: Build Mora APK
+
+on:
+  push:
+    branches:
+      - main
+      - release/mora-vi
+      - "ci/**"
+      - "fix/**"
+  pull_request:
+    branches:
+      - main
+      - release/mora-vi
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+
+    steps:
+      - name: Checkout source
+        uses: actions/checkout@v4
+
+      - name: Set up Java
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+
+      - name: Set up Android SDK
+        uses: android-actions/setup-android@v3
+
+      - name: Install Android build tools
+        run: sdkmanager "build-tools;36.0.0"
+
+      - name: Generate CI debug key
+        run: |
+          keytool -genkeypair -v \
+            -keystore "$RUNNER_TEMP/mora-ci.keystore" \
+            -storepass android \
+            -keypass android \
+            -alias mora-ci \
+            -keyalg RSA \
+            -keysize 2048 \
+            -validity 10000 \
+            -dname "CN=Mora CI, OU=F4NT45Y, O=F4NT45Y, L=Unknown, ST=Unknown, C=US"
+
+      - name: Build, align, and sign APK
+        env:
+          KEYSTORE: ${{ runner.temp }}/mora-ci.keystore
+          KEY_ALIAS: mora-ci
+          KEYSTORE_PASSWORD: android
+          KEY_PASSWORD: android
+          OUTPUT: mora-vi-trimmed.apk
+        run: bash .github/scripts/build-apk.sh
+
+      - name: Upload APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: mora-vi-trimmed
+          path: mora-vi-trimmed.apk
+          if-no-files-found: error
