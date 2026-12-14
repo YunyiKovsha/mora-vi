@@ -1,4 +1,4 @@
-# Mora Assistant, with better Vietnamese localization and custom voice language 🔉
+# Mora 7 – Android compatibility and feature repair
 
 You can download the <code>.apk</code> file from [releases](https://github.com/YunyiKovsha/mora-vi/releases) or download source code and build it for yourself with [buildapp](https://github.com/mon231/buildapp).  
 **Use at your own risk, good luck!**
@@ -19,9 +19,12 @@ This project is a fork of [Nubia Red Magic Ported Apps RM9P](https://github.com/
 
 # About this fork
 
+- Adds an English locale and converts the default locale to English.
 - Polishing the localization of Vietnamese (our Fatherland language).
 - Change voice language to Chinese and Japanese (for details, read release notes).
 - Removed some unused voice language packs.
+- Repairs Android compatibility for charging animation launch, low-battery
+  notifications, and live-wallpaper synchronization.
 
 # Source and build
 
@@ -38,9 +41,16 @@ java -jar apktool.jar b mora-vi -o mora-vi.apk
 
 # Known limitations
 
-- Charging animation is launched directly when Android reports
-  `ACTION_POWER_CONNECTED`, so no MacroDroid or other automation app is
-  required.
+- Charging animation launch uses a foreground-service notification with a
+  `PendingIntent`. Android background activity launch restrictions may still
+  require the user to tap the notification on some devices or Android versions.
+- Low-battery notifications require notification permission on Android 13 and
+  newer. Battery optimization and OEM background-execution policies may affect
+  delivery.
+- Lock-screen wallpaper support depends on the active launcher and Android
+  version.
+- The compatibility changes have been compiled and packaged, but hardware
+  behavior has not yet been verified on every device.
 - Alarm scheduling now opens the exact-alarm permission settings for the
   current app when Android requires that permission.
 
@@ -63,3 +73,12 @@ java -jar apktool.jar b mora-vi -o mora-vi.apk
 
 - Added GitHub Actions workflows for reproducible APK builds and signed
   release publishing.
+- Added an English locale and converted the default locale to English.
+- Added a charging launch notification and power-connect/disconnect state
+  handling without requiring MacroDroid.
+- Added low-battery notification-channel support, configurable threshold
+  handling, deduplication, and recovery reset.
+- Added a persistent wallpaper-component fallback when the active live
+  wallpaper service has no in-memory static reference.
+- Compiled and packaged the APK with Apktool 2.10.0. Hardware behavior remains
+  pending verification.
