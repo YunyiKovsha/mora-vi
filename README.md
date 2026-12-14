@@ -1,9 +1,12 @@
 # Mora 7 – Android compatibility and feature repair
 
-You can download the <code>.apk</code> file from [releases](https://github.com/YunyiKovsha/mora-vi/releases) or download source code and build it for yourself with [buildapp](https://github.com/mon231/buildapp).  
+You can download the <code>.apk</code> file from the
+[F4NT45Y/mora7 releases](https://github.com/F4NT45Y/mora7/releases) or
+download source code and build it for yourself with
+[buildapp](https://github.com/mon231/buildapp).  
 **Use at your own risk, good luck!**
 
-[![Downloads](https://img.shields.io/github/downloads/YunyiKovsha/mora-vi/total)](https://github.com/YunyiKovsha/mora-vi/releases)
+[![Downloads](https://img.shields.io/github/downloads/F4NT45Y/mora7/total)](https://github.com/F4NT45Y/mora7/releases)
 
 # Information
 
