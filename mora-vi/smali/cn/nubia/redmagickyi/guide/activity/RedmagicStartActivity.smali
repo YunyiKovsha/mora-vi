@@ -399,10 +399,40 @@
 .end method
 
 .method protected onCreate(Landroid/os/Bundle;)V
-    .locals 3
+    .locals 4
 
     invoke-super {p0, p1}, Lcn/nubia/redmagickyi/redmagicapp/j;->onCreate(Landroid/os/Bundle;)V
 
+    sget v0, Landroid/os/Build$VERSION;->SDK_INT:I
+
+    const/16 v1, 0x21
+
+    if-ge v0, v1, :cond_request_notifications
+
+    goto :cond_notifications_done
+
+    :cond_request_notifications
+    const-string v3, "android.permission.POST_NOTIFICATIONS"
+
+    invoke-virtual {p0, v3}, Landroid/app/Activity;->checkSelfPermission(Ljava/lang/String;)I
+
+    move-result v0
+
+    if-eqz v0, :cond_notifications_done
+
+    const/4 v1, 0x1
+
+    new-array v1, v1, [Ljava/lang/String;
+
+    const/4 v2, 0x0
+
+    aput-object v3, v1, v2
+
+    const/16 v0, 0x3e9
+
+    invoke-virtual {p0, v1, v0}, Landroid/app/Activity;->requestPermissions([Ljava/lang/String;I)V
+
+    :cond_notifications_done
     const/4 p1, 0x1
 
     invoke-virtual {p0, p1}, Landroid/app/Activity;->requestWindowFeature(I)Z

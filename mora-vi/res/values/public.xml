@@ -6590,4 +6590,8 @@
     <public type="xml" name="standalone_badge_offset" id="0x7f120004" />
     <public type="xml" name="upgrade_filepaths" id="0x7f120005" />
     <public type="xml" name="wallpaper" id="0x7f120006" />
+    <public type="string" name="mora_charging_notification_text" id="0x7f0f026e" />
+    <public type="string" name="mora_charging_notification_title" id="0x7f0f0271" />
+    <public type="string" name="mora_low_battery_notification_title" id="0x7f0f026f" />
+    <public type="string" name="mora_low_battery_notification_text" id="0x7f0f0270" />
 </resources>

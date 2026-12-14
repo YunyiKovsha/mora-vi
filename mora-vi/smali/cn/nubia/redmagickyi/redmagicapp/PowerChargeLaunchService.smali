@@ -18,7 +18,7 @@
     return-void
 .end method
 
-.method private a()V
+.method private a(Landroid/app/PendingIntent;)V
     .locals 7
 
     const-string v0, "notification"
@@ -33,9 +33,13 @@
 
     sget-object v2, Lcn/nubia/redmagickyi/redmagicapp/PowerChargeLaunchService;->b:Ljava/lang/String;
 
-    const-string v3, "Mora charging"
+    const/4 v4, 0x4
 
-    const/4 v4, 0x2
+    const v3, 0x7f0f0271
+
+    invoke-virtual {p0, v3}, Landroid/app/Service;->getString(I)Ljava/lang/String;
+
+    move-result-object v3
 
     invoke-direct {v1, v2, v3, v4}, Landroid/app/NotificationChannel;-><init>(Ljava/lang/String;Ljava/lang/CharSequence;I)V
 
@@ -65,15 +69,29 @@
 
     invoke-virtual {v1, v2}, Landroid/app/Notification$Builder;->setContentTitle(Ljava/lang/CharSequence;)Landroid/app/Notification$Builder;
 
-    const-string v2, "Launching Mora charging animation"
+    const v2, 0x7f0f026e
+
+    invoke-virtual {p0, v2}, Landroid/app/Service;->getString(I)Ljava/lang/String;
+
+    move-result-object v2
 
     invoke-virtual {v1, v2}, Landroid/app/Notification$Builder;->setContentText(Ljava/lang/CharSequence;)Landroid/app/Notification$Builder;
 
-    const/4 v2, -0x2
+    invoke-virtual {v1, p1}, Landroid/app/Notification$Builder;->setContentIntent(Landroid/app/PendingIntent;)Landroid/app/Notification$Builder;
+
+    const/4 v3, 0x1
+
+    invoke-virtual {v1, p1, v3}, Landroid/app/Notification$Builder;->setFullScreenIntent(Landroid/app/PendingIntent;Z)Landroid/app/Notification$Builder;
+
+    invoke-virtual {v1, v3}, Landroid/app/Notification$Builder;->setAutoCancel(Z)Landroid/app/Notification$Builder;
+
+    const/4 v2, 0x1
 
     invoke-virtual {v1, v2}, Landroid/app/Notification$Builder;->setPriority(I)Landroid/app/Notification$Builder;
 
     invoke-virtual {v1, v3}, Landroid/app/Notification$Builder;->setOnlyAlertOnce(Z)Landroid/app/Notification$Builder;
+
+    const/4 v3, 0x0
 
     invoke-virtual {v1, v3}, Landroid/app/Notification$Builder;->setOngoing(Z)Landroid/app/Notification$Builder;
 
@@ -101,8 +119,6 @@
 .method public onStartCommand(Landroid/content/Intent;II)I
     .locals 3
 
-    invoke-direct {p0}, Lcn/nubia/redmagickyi/redmagicapp/PowerChargeLaunchService;->a()V
-
     new-instance v0, Landroid/content/Intent;
 
     const-class v1, Lcn/nubia/redmagickyi/redmagicapp/PowerChargeActivity;
@@ -113,9 +129,17 @@
 
     invoke-virtual {v0, v1}, Landroid/content/Intent;->addFlags(I)Landroid/content/Intent;
 
-    invoke-virtual {p0, v0}, Landroid/app/Service;->startActivity(Landroid/content/Intent;)V
+    const/16 v1, 0x67
 
-    const/4 v0, 0x1
+    const/high16 v2, 0x0a000000
+
+    invoke-static {p0, v1, v0, v2}, Landroid/app/PendingIntent;->getActivity(Landroid/content/Context;ILandroid/content/Intent;I)Landroid/app/PendingIntent;
+
+    move-result-object v0
+
+    invoke-direct {p0, v0}, Lcn/nubia/redmagickyi/redmagicapp/PowerChargeLaunchService;->a(Landroid/app/PendingIntent;)V
+
+    const/4 v0, 0x0
 
     invoke-virtual {p0, v0}, Landroid/app/Service;->stopForeground(Z)V
 

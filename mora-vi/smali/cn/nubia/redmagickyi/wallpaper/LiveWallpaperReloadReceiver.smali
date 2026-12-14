@@ -15,7 +15,7 @@
 
 # virtual methods
 .method public onReceive(Landroid/content/Context;Landroid/content/Intent;)V
-    .locals 2
+    .locals 4
 
     invoke-virtual {p2}, Landroid/content/Intent;->getAction()Ljava/lang/String;
 
@@ -32,7 +32,57 @@
     return-void
 
     :cond_0
-    invoke-static {}, Lcn/nubia/redmagickyi/wallpaper/hub/inspired/service/WallPaperUnityService;->reloadLiveWallpaper()V
+    invoke-static {}, Lcn/nubia/redmagickyi/wallpaper/hub/inspired/service/WallPaperUnityService;->reloadLiveWallpaper()Z
 
+    move-result v0
+
+    if-eqz v0, :cond_fallback
+
+    return-void
+
+    :cond_fallback
+
+    invoke-static {p1}, Landroid/app/WallpaperManager;->getInstance(Landroid/content/Context;)Landroid/app/WallpaperManager;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Landroid/app/WallpaperManager;->getWallpaperInfo()Landroid/app/WallpaperInfo;
+
+    move-result-object v1
+
+    if-eqz v1, :cond_done
+
+    invoke-virtual {v1}, Landroid/app/WallpaperInfo;->getComponent()Landroid/content/ComponentName;
+
+    move-result-object v1
+
+    if-eqz v1, :cond_done
+
+    invoke-virtual {v1}, Landroid/content/ComponentName;->getClassName()Ljava/lang/String;
+
+    move-result-object v2
+
+    const-string v3, "cn.nubia.redmagickyi.wallpaper.hub.inspired.service.WallPaperUnityService"
+
+    invoke-virtual {v3, v2}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v3
+
+    if-nez v3, :cond_set_component
+
+    :cond_check_second
+
+    const-string v3, "cn.nubia.redmagickyi.wallpaper.WallPaperUnityService"
+
+    invoke-virtual {v3, v2}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v3
+
+    if-eqz v3, :cond_done
+
+    :cond_set_component
+    invoke-virtual {v0, v1}, Landroid/app/WallpaperManager;->setWallpaperComponent(Landroid/content/ComponentName;)V
+
+    :cond_done
     return-void
 .end method

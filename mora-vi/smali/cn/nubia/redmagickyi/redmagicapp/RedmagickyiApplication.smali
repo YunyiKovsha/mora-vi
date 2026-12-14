@@ -310,7 +310,7 @@
 .end method
 
 .method public onCreate()V
-    .locals 3
+    .locals 4
 
     invoke-super {p0}, Landroid/app/Application;->onCreate()V
 
@@ -349,6 +349,35 @@
     if-eqz v0, :cond_0
 
     invoke-static {p0}, Lb/a/e/i/d/c/f/a;->a(Landroid/content/Context;)V
+
+    new-instance v0, Lcn/nubia/redmagickyi/redmagicapp/LowBatteryReceiver;
+
+    invoke-direct {v0}, Lcn/nubia/redmagickyi/redmagicapp/LowBatteryReceiver;-><init>()V
+
+    new-instance v1, Landroid/content/IntentFilter;
+
+    invoke-direct {v1}, Landroid/content/IntentFilter;-><init>()V
+
+    const-string v2, "android.intent.action.BATTERY_CHANGED"
+
+    invoke-virtual {v1, v2}, Landroid/content/IntentFilter;->addAction(Ljava/lang/String;)V
+
+    sget v3, Landroid/os/Build$VERSION;->SDK_INT:I
+
+    const/16 v2, 0x21
+
+    if-lt v3, v2, :cond_receiver_flags
+
+    invoke-virtual {p0, v0, v1}, Landroid/content/Context;->registerReceiver(Landroid/content/BroadcastReceiver;Landroid/content/IntentFilter;)Landroid/content/Intent;
+
+    goto :cond_receiver_done
+
+    :cond_receiver_flags
+    const/4 v2, 0x4
+
+    invoke-virtual {p0, v0, v1, v2}, Landroid/content/Context;->registerReceiver(Landroid/content/BroadcastReceiver;Landroid/content/IntentFilter;I)Landroid/content/Intent;
+
+    :cond_receiver_done
 
     :cond_0
     sget-object v0, Lcn/nubia/redmagickyi/redmagicapp/RedmagickyiApplication;->b:Ljava/lang/String;

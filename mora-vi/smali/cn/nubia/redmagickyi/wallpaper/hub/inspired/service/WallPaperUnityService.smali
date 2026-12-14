@@ -2216,14 +2216,16 @@
     return-void
 .end method
 
-.method public static reloadLiveWallpaper()V
+.method public static reloadLiveWallpaper()Z
     .locals 2
 
     sget-object v0, Lcn/nubia/redmagickyi/wallpaper/hub/inspired/service/WallPaperUnityService;->z:Lcn/nubia/redmagickyi/wallpaper/hub/inspired/service/WallPaperUnityService;
 
     if-nez v0, :cond_0
 
-    return-void
+    const/4 v0, 0x0
+
+    return v0
 
     :cond_0
     const-class v1, Lb/a/e/i/d/b/f/c/b/c;
@@ -2234,7 +2236,9 @@
 
     invoke-virtual {v1, v0}, Lb/a/e/i/d/b/f/c/b/a;->f(Landroid/content/Context;)V
 
-    return-void
+    const/4 v0, 0x1
+
+    return v0
 .end method
 
 .method public onCreateEngine()Landroid/service/wallpaper/WallpaperService$Engine;

@@ -27,6 +27,8 @@
     <uses-permission android:name="android.permission.REQUEST_DELETE_PACKAGES"/>
     <uses-permission android:name="android.permission.FOREGROUND_SERVICE"/>
     <uses-permission android:name="android.permission.FOREGROUND_SERVICE_SPECIAL_USE"/>
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
+    <uses-permission android:name="android.permission.USE_FULL_SCREEN_INTENT"/>
     <uses-permission android:name="cn.nubia.permission.BIND_DATA_COLLECTION"/>
     <uses-permission android:name="android.permission.READ_WALLPAPER_INTERNAL"/>
     <uses-permission android:name="android.permission.SET_WALLPAPER"/>
@@ -88,6 +90,14 @@
         <receiver android:directBootAware="true" android:enabled="true" android:exported="true" android:name="cn.nubia.redmagickyi.redmagicapp.PowerChargeReceiver" android:process=":powercharge">
             <intent-filter>
                 <action android:name="android.intent.action.ACTION_POWER_CONNECTED"/>
+                <action android:name="android.intent.action.ACTION_POWER_DISCONNECTED"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:directBootAware="true" android:enabled="true" android:exported="false" android:name="cn.nubia.redmagickyi.redmagicapp.LowBatteryReceiver" android:process=":lowbattery">
+            <intent-filter>
+                <action android:name="android.intent.action.BATTERY_CHANGED"/>
+                <action android:name="android.intent.action.BATTERY_LOW"/>
+                <action android:name="android.intent.action.BATTERY_OKAY"/>
             </intent-filter>
         </receiver>
         <service android:directBootAware="true" android:enabled="true" android:exported="false" android:foregroundServiceType="specialUse" android:name="cn.nubia.redmagickyi.redmagicapp.PowerChargeLaunchService" android:process=":powercharge">
